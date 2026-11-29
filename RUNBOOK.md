@@ -52,6 +52,7 @@ Series: **Monkey King, 5 parts** (P1 26 Nov, P2 27 Nov, P3 Heaven's Worst Job 28
 
 ## 4. Motivational episodes
 Use the channel's stickman skill. First research (web search) what motivational Shorts are going viral now in that language; take the structure/angle that made them explode (the "cherry on top": a counterintuitive first line, a shocking stat, a story twist, a loopable last line). Never copy text or footage; write an original script.
+Then read `office/<channel>/improve.md` (if present) and improve ONE aspect per video as it says (user request, 29 Nov 2026); log the focus in brief.md.
 
 ## 5. Upload (all channels)
 1. Host the file publicly on the `uploads` branch (keeps the main history small):

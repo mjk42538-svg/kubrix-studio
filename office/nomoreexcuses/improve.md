@@ -1,0 +1,34 @@
+# Improvement plan: make each video better than the last (user request, 29 Nov 2026)
+Rule (every run): pick ONE aspect below, push it as far as you can in today's video, and keep everything that already works.
+- Default: take the first aspect in the ladder whose Status isn't DONE. If yesterday's stats show a clear weakness
+  (low average % viewed, a drop in the first 3 s, no comments), fix that aspect first.
+- Write "Improvement focus: <aspect>, what changed, how to judge it" in the episode brief.md, and update the ladder Status below.
+- The next run checks that video's retention/comments against the previous ones and adds a line to lessons.md (kept / reverted / tune).
+- Never lose an earlier gain: once an aspect is DONE it stays in every video.
+
+## What the user's reference videos do (sheets in references/)
+Ref 1, "WHO SURVIVES?" (@lk.animator, 40 s, music-driven, very loud mix). Personified emotions (PROCRASTINATION, FEAR, ADRENALINE,
+OBSESSION, RAGE) are little stickmen with FACES, each trapped in an engine cylinder. A live HUD stays on screen the whole time
+(RPM / FUEL % / SLOW MOTION) and changes every second. Each character has a name tag plus a one-line dialogue box ("NO, NO, NO!",
+"THAT WON'T STOP ME.", "I'LL RIP YOU APART!"). Elimination format: losers get crushed ("ELIMINATED"). Fuel runs down to 14 %, RPM to 0,
+and the winner (Obsession) says "WORTH IT." The hook is a question the viewer wants to predict = comments.
+Ref 2, "¿QUÉ LE GANA AL TALENTO?" (@hierro_project, 45 s). Illustrated stickman (face, eyebrows, sweat, limbs) lifting a barbell on a
+night city rooftop with string lights. A big DÍA 1 → 7 → 30 → 47 → 127 → 210 → 313 → 365 counter and a weight tag
+(40 KG → 220 KG) climb all video. Labeled rivals (EGO, TALENTO, MOTIVACIÓN) laugh ("JA JA"). Low point: rain, lightning, gray frame,
+doubt labels ("NO ES PARA TI", "EL TALENTO NO SE ENTRENA"). Turning line: "NADIE VA A VENIR A SALVARTE." Light changes with time
+(night → sunset → day). The hero's name is revealed letter by letter (DISC___ → DISCIPLINA, golden glow ring), then "El talento se cansa.
+La disciplina, no." It ends on a cliffhanger question: "Ahora viene alguien más fuerte. ¿Quién crees que es?" (series + comments).
+What both share: characters with emotions acting out a story (not an infographic), one continuous world instead of slide cuts,
+a number on screen that always moves (built-in progress = people stay to see the end), personified concepts with labels,
+a question hook, and a question/cliffhanger ending.
+
+## Ladder (one per video, in this order unless stats say otherwise)
+| # | Aspect | What "done well" looks like | Status |
+|---|---|---|---|
+| 1 | Characters with emotion | Hero + rivals get faces (eyes, brows, mouth), arms/legs, poses, sweat/anger marks. Rivals are personified concepts with name tags (EXCUSES, COMFORT, EGO, TALENT, THE COUCH...). | TODO (next) |
+| 2 | Always-moving counter / HUD | A persistent on-screen meter for the whole video (DAY 1→365, HOURS, KG, FUEL %, $), changing at every beat and ending at a payoff number. | TODO |
+| 3 | One continuous world | A single illustrated setting (rooftop / gym / office at night / engine) with lights, weather and time-of-day lighting shifts to show progress. No slide-style scene swaps. | TODO |
+| 4 | Story arc | Question hook → rivals mock → low point (rain, doubt labels) → turning line → letter-by-letter name reveal → cliffhanger question ending that sets up a series. | TODO |
+| 5 | Character dialogue | Short dialogue boxes with a speaker tag ("EXCUSES: Tomorrow."), fewer full-sentence captions; voiceover stays as narrator. | TODO |
+| 6 | Sound punch | Music-driven mix with hits on every counter jump and reveal; louder, punchier SFX (keep the voice clear). | TODO |
+| 7 | Format test: tournament | "WHO SURVIVES?" elimination of personified habits/emotions, with viewers guessing the winner. | TODO |
