@@ -1,1 +1,2 @@
-Part 4 script DRAFT written 28 Nov by the daily run (not voiced yet). Next run: generate ONE take with Salva from script_tagged.txt (eleven_v4, generations_count 1), save as audio/voice.mp3, then build like monkey3 (copy web/, reuse mworld3 heaven sets + army).
+Part 4 voice GENERATED Sun Nov 29 16:02:27 UTC 2026 (Salva, eleven_v4, flow YOc9jW7kOGyrGNsdP0tx, session JpNgS3CwZ5oWXbh4OBnM, 1,214 credits). Do NOT generate again — re-download from that flow if needed.
+Downloaded Sun Nov 29 16:02:55 UTC 2026 75.9 s
