@@ -5,4 +5,5 @@
 - (in production) The November 2026 Polar Bear · not understanding the meme freezes you · snowy town · Benny
 - 2026-11-26 · The Monkey King Part 1 · legend retelling (series 1/5) · Flower Fruit Mountain/heaven/temple · Sun Wukong — PUBLISHED by user 26 Nov
 - 2026-11-27 · The Monkey King Part 2: I Cloned Myself… Then Erased My Own Death · legend retelling (series 2/5) · demon lair/dragon palace/underworld/heaven · Sun Wukong — PUBLISHED by user 27 Nov (xLMJ35WaSzw)
-- 2026-11-28 · The Monkey King Part 3: 100,000 Soldiers Surrounded My House… I Deserve It · legend retelling (series 3/5) · stable/peach garden/banquet/Laozi's lab/mountain + army · Sun Wukong — BUILT; upload rate-limited (manual upload needed)
+- 2026-11-28 · The Monkey King Part 3: 100,000 Soldiers Surrounded My House… I Deserve It · legend retelling (series 3/5) · stable/peach garden/banquet/Laozi's lab/mountain + army · Sun Wukong — PUBLISHED by user 28 Nov (ELJoUtVkIg8)
+- 2026-11-29 · The Monkey King Part 4: Thrown in a Furnace… I Came Out With Laser Eyes · legend retelling (series 4/5) · Laozi's lab/heaven hall/sea/temple/furnace interior/Buddha's lotus · Sun Wukong vs Erlang Shen — BUILT; see episode status.md for upload

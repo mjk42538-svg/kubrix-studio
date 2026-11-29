@@ -1,4 +1,8 @@
 # Stats log (newest first)
+- 2026-11-29 16:20 UTC · channel snapshot: 8,590 total views (+1,863 vs 28 Nov) · 24 subscribers (+1) · 7 public videos (P3 uploaded by the user 28 Nov, 19:59 Madrid)
+  - Lifetime per video (Data API): P3 710 views / 7 likes in ~20 h · P2 1,224 / 24 · P1 1,352 / 39 · HUSS 1,519 · Don't Swipe 1,456 · One Wish 1,376 · Danced 1,333
+  - Last 7 days (Analytics): Monkey King P1 1,094 views, 40.9% APV (46.7 s of 1:54), +8 subs (best sub conversion: 0.73%) · One Wish 55.2% APV (48.3 s), +3 · Don't Swipe 54.3% (38.4 s), +1 · HUSS 50.1% (42.4 s), +4 · Danced 47.2% (19.2 s), +1
+  - New comment: @marisarobertson2186 on Don't Swipe ("Hi") → replied
 - 2026-11-28 11:00 UTC · channel snapshot: 6,727 total views (+142 vs 27 Nov snapshot; the channel total lags the per-video counters) · 23 subscribers (+5) · 6 public videos
   - Lifetime per video (Data API): Monkey King P2 1,175 views / 23 likes in ~15 h (published by the user 27 Nov 21:05 Madrid) · P1 1,343 views / 38 likes · Don't Swipe 1,449 · HUSS party 1,501 · One Wish 1,360 · Danced Itself Sick 1,329
   - Last 7 days (Analytics, P1/P2 not in rows yet): One Wish 54.3% APV (46.8 s) · Don't Swipe 53.3% (37.5 s) · HUSS 50.2% (42.4 s) · Danced 45.2% (18.4 s)

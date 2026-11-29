@@ -8,3 +8,5 @@
 7. +6 subs in one day right after the first series part went out: keep the series cadence daily and always end with "Part N+1" + a pinned comment.
 8. (28 Nov data) Series parts get the fastest start yet: P2 hit 1,175 views and 23 likes in ~15 h, and the channel gained +5 subs that day. Keep one part per day and the "Part N+1" line.
 9. Process: before rebuilding an episode, check the channel's video list (Windsor `video_title`/`published_at`). P2 was already live (the user uploaded it by hand after the rate-limit failure); trust the channel, not only used.md.
+10. (29 Nov data) The series opener converts best: Monkey King P1 gave +8 subs from 1,094 views (0.73%, ~3× the standalone stories) even with the lowest APV (40.9%, it is 1:54 long). The next series must open with a Part 1 as strong as this one; parts 2+ inherit its viewers.
+11. (29 Nov data) P3 started slower (710 views in ~20 h vs P2's 1,175 in ~15 h). It went out at 19:59 Madrid instead of 21:00, and with no hashtags in the title. Keep the 21:00 slot and the same title pattern as P2 (curiosity line + "(Part N)" + hashtags in the description) and compare P4's first day before changing more.

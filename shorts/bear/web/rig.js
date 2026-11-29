@@ -53,7 +53,7 @@ export function drawFace(c, f, opt = {}) {
       ell(c, x, ey, rx * 1.18, ry * 1.08, INK); ell(c, x, ey, rx * 1.0, ry * 0.92, '#ffffff');
       const pr = 17 * f.pupilS; ell(c, x + lx * 0.8, ey + ly * 0.6, pr, pr * 1.15, INK); ell(c, x + lx * 0.8 - pr * 0.35, ey + ly * 0.6 - pr * 0.4, pr * 0.32, pr * 0.32, '#ffffff');
     } else {
-      ell(c, x + lx * 0.4, ey + ly * 0.4, rx, ry, INK);
+      ell(c, x + lx * 0.4, ey + ly * 0.4, rx, ry, opt.eyeCol || INK);
       if (!f.stare) { ell(c, x + lx * 0.4 - rx * 0.3, ey + ly * 0.4 - ry * 0.42, rx * 0.36, rx * 0.36, '#ffffff'); ell(c, x + lx * 0.4 + rx * 0.32, ey + ly * 0.4 + ry * 0.3, rx * 0.15, rx * 0.15, 'rgba(255,255,255,0.8)'); }
       else ell(c, x + lx * 0.4 - rx * 0.25, ey + ly * 0.4 - ry * 0.4, rx * 0.12, rx * 0.12, 'rgba(255,255,255,0.9)');
     }
@@ -160,7 +160,7 @@ export class Rig {
     set(this.LL.hp, p.hipL); set(this.LL.kn, p.knL); set(this.LL.an, p.anL); set(this.LR.hp, p.hipR); set(this.LR.kn, p.knR); set(this.LR.an, p.anR);
     if (this.acc?.update) this.acc.update(p);
     const f = p.faceP || faceParams(p.face || 'neutral', p.face || 'neutral', 0);
-    const key = JSON.stringify(f, (k, v) => typeof v === 'number' ? Math.round(v * 100) / 100 : v) + (p.blink || 0);
+    const key = JSON.stringify(f, (k, v) => typeof v === 'number' ? Math.round(v * 100) / 100 : v) + (p.blink || 0) + (this.faceOpt.eyeCol || '');
     if (key !== this.fkey) { this.fkey = key; drawFace(this.fctx, f, { ...this.faceOpt, blink: p.blink || 0 }); this.ftex.needsUpdate = true; }
     if (this.ice) this.ice.update(p.ice || 0, p.t || 0);
     this.root.updateMatrixWorld(true);

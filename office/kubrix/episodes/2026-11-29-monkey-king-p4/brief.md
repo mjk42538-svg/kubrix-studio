@@ -1,0 +1,7 @@
+# Brief — The Monkey King Part 4: War With Heaven (2026-11-29)
+- Series 4/5. Hook (flash-forward): Wukong bursts out of Laozi's furnace with glowing gold eyes — "I got thrown into a furnace. On purpose. And I came out with laser eyes."
+- Story: recap (100,000 soldiers, 1,000 hair clones, heaven loses again) → Emperor calls Erlang Shen (three eyes + angry dog) → shapeshift chase: hawk / fish / bigger fish → Wukong becomes a temple, but his tail sticks out as the flagpole → Erlang laughs, the dog bites his leg ("Ow.") → tied up: swords, lightning, fire bounce off ("Thanks, peaches") → Laozi: "Put him in my furnace. Forty-nine days." → hides in the windy corner (DAY 1→49 counter) → Day 49: BOOM, kicks the lid off → gold eyes → smashes to the throne → a calm voice: "Monkey. Want to make a bet?" (giant golden Buddha on a lotus) → "Part five. The bet that changed everything."
+- Personal stake in line 1 (lesson 6); "Part five" said before the last 5 s (lessons 1/7).
+- Cover (frame 0): "LASER EYES / 49 DAYS IN FIRE" over Wukong bursting out of the furnace.
+- Voice: Salva (ElevenLabs eleven_v4), ONE take, 75.9 s → tightened to 66.1 s (1,983 frames).
+- New props (shorts/monkey4/web/mworld4.js): Erlang's dog, hawk, two fish, temple face + tail flagpole, gold ropes, lightning bolt, furnace interior, Buddha halo + lotus. New cast: Erlang (third eye), Laozi, Buddha, 5 hair clones. Engine: optional eye colour (rig faceOpt.eyeCol) for the gold eyes.
