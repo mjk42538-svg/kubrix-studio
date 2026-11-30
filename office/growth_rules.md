@@ -26,5 +26,8 @@ writes a "Growth rules check" block in brief.md (one line per rule: applied / no
 7. **Custom thumbnails** (Shorts show up on the homepage and in search).
    → Frame 0 is designed as the thumbnail (big 2–4 word title); cover.jpg is saved and sent every day. Windsor can't set thumbnails.
 8. **Consistency without spamming:** fresh channel → about 2 Shorts a day with a gap between them; never 5–10 at the same time.
-   → Now: 1 Short/day per channel at 21:00 Madrid. Going to 2/day needs the user's go-ahead (a second scheduled run, about double ElevenLabs
-     credits), so it is NOT switched on yet. Never upload more than 2 a day per channel; keep at least ~6 h between them.
+   → User decision (30 Nov 2026): stay at 1 Short/day per channel WHILE ElevenLabs credits last. Once a run finds fewer than 1,500
+     credits and switches to the free voice (RUNBOOK 2b), that run and every run after it make 2 Shorts per channel: one scheduled for
+     21:00 Madrid today and one for 13:00 Madrid tomorrow (8 h gap, never both at once). Each gets its own episode folder, used.md line and
+     upload, and they must be two clearly different ideas. When ElevenLabs credits come back after the monthly reset, go back to 1/day.
+     No new scheduled tasks are needed: the existing daily run makes both. Never more than 2 a day per channel.

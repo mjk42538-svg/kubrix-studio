@@ -38,6 +38,7 @@ The user finds flat TTS too robotic, so pick the most EXPRESSIVE free option tha
 2. Otherwise web-search for the best current free, open-source, expressive TTS whose license allows commercial use (e.g. Chatterbox (MIT, emotion control), Kokoro (Apache-2.0), or newer ones). Only use packages from pip/npm/GitHub releases; never run unknown installers or anything that asks for account credentials.
    Model weights hosted on huggingface.co need that domain allowed in Settings → Capabilities; if the download is refused, use an engine whose files come from GitHub releases (Kokoro works: `pip install kokoro-onnx soundfile` + `kokoro-v1.0.int8.onnx` and `voices-v1.0.bin` from github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/; English voices am_puck/am_echo/am_michael/am_fenrir, Spanish em_alex/em_santa).
 3. Make it as expressive as possible: generate line by line, vary speed per line (faster for excitement, slower for drama), insert real pauses, and pick the most energetic voice.
+5. While on the free voice, motivational channels make 2 Shorts per run (21:00 today + 13:00 tomorrow Madrid); see `office/growth_rules.md` tip 8 (user decision, 30 Nov 2026).
 4. Write what you chose (engine, voice per channel, settings, license) to `office/voice_fallback.md` and commit it, and tell the user in the summary that a free voice was used and which.
 
 ## 3. Kubrix episode (3D engine)
