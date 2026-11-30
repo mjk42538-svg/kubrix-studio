@@ -1,4 +1,8 @@
 # Stats log (newest first)
+- 2026-11-30 11:00 UTC · channel snapshot: 9,039 total views (+449 vs 29 Nov) · 25 subscribers (+1) · 8 public videos (P4 uploaded by the user 29 Nov, 21:51 Madrid)
+  - Lifetime per video (Data API, cached): P4 241 views / 4 likes (first hours) · P3 775 / 8 · P2 1,231 / 24 · P1 1,353 / 39 · HUSS 1,519 · Don't Swipe 1,460 · One Wish 1,377 · Danced 1,333
+  - Last 7 days (Analytics): P1 1,331 views, 40.7% APV (46.5 s), +10 subs · P2 1,169 views, 41.3% APV (34.9 s), +4 subs · One Wish 55.5% (48.6 s), +3 · Don't Swipe 54.4% (38.6 s), +1 · HUSS 50.2% (42.3 s), +4 · Danced 47.3% (19.1 s), +1
+  - New comment: @Sam-l1h5m on P4 ("Son wukong") → replied
 - 2026-11-29 16:20 UTC · channel snapshot: 8,590 total views (+1,863 vs 28 Nov) · 24 subscribers (+1) · 7 public videos (P3 uploaded by the user 28 Nov, 19:59 Madrid)
   - Lifetime per video (Data API): P3 710 views / 7 likes in ~20 h · P2 1,224 / 24 · P1 1,352 / 39 · HUSS 1,519 · Don't Swipe 1,456 · One Wish 1,376 · Danced 1,333
   - Last 7 days (Analytics): Monkey King P1 1,094 views, 40.9% APV (46.7 s of 1:54), +8 subs (best sub conversion: 0.73%) · One Wish 55.2% APV (48.3 s), +3 · Don't Swipe 54.3% (38.4 s), +1 · HUSS 50.1% (42.4 s), +4 · Danced 47.2% (19.2 s), +1
