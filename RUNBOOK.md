@@ -52,6 +52,7 @@ Series: **Monkey King, 5 parts — COMPLETE** (P1 26 Nov, P2 27 Nov, P3 28 Nov, 
 
 ## 4. Motivational episodes
 Use the channel's stickman skill. First research (web search) what motivational Shorts are going viral now in that language; take the structure/angle that made them explode (the "cherry on top": a counterintuitive first line, a shocking stat, a story twist, a loopable last line). Never copy text or footage; write an original script.
+**Before scripting, read `office/growth_rules.md` (user order, 30 Nov 2026: follow the Vruuk "Shorts stuck at 1K" tips on both motivational channels) and log a "Growth rules check" in brief.md.**
 Then read `office/<channel>/improve.md` (if present) and improve ONE aspect per video as it says (user request, 29 Nov 2026); log the focus in brief.md.
 
 ## 5. Upload (all channels)

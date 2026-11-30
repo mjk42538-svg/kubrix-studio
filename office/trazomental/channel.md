@@ -4,3 +4,4 @@
 - Formato: Short motivacional de stickman (skill viral-stickman-video-es), 30–60 s
 - Voz ElevenLabs: Salva hyKxCTlAqtnW188CgltM (castellano peninsular, profunda)
 - Estilo: primera frase contraintuitiva, una verdad incómoda, frases cortas, final que hace loop, pregunta para comentarios
+- Reglas de crecimiento (orden del usuario, 30 nov 2026): seguir office/growth_rules.md (consejos de Vruuk "Shorts atascados en 1K") en cada vídeo: rotar la idea, 3 primeros segundos que frenen el scroll, gancho para comentarios + invitación sutil a suscribirse, lista de sonidos en tendencia para la subida manual
