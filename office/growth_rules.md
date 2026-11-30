@@ -31,3 +31,16 @@ writes a "Growth rules check" block in brief.md (one line per rule: applied / no
      21:00 Madrid today and one for 13:00 Madrid tomorrow (8 h gap, never both at once). Each gets its own episode folder, used.md line and
      upload, and they must be two clearly different ideas. When ElevenLabs credits come back after the monthly reset, go back to 1/day.
      No new scheduled tasks are needed: the existing daily run makes both. Never more than 2 a day per channel.
+
+## Kubrix (@mjk-m2m) too (user order, 30 Nov 2026: "also apply the changes in Kubrix channel")
+Same 8 tips and the same credit rule; Kubrix-specific notes:
+- Tip 2 (different ideas): no two episodes in a row with the same premise type. Mix series parts with standalone "In this world, X..."
+  stories (lesson 12: standalones keep 50–55% vs ~41% for series parts), and every part's line 1 must make sense to a brand-new viewer.
+- Tip 3 (study viral): research 2–3 viral Roblox-story / animated-story Shorts and TikToks (hook, length, pacing, captions) in brief.md.
+- Tip 4 (first 3–4 s): frame 0 = the craziest image already in motion + big cover caption + a loud hit SFX; no recap longer than 5 s.
+- Tip 5 (engagement): a "what would YOU do?" / "pick one" comment trigger and one natural follow line in the story (keep the
+  "Part N+1, follow so you don't miss it" cliffhanger for series). Kid-friendly wording; never ask kids for personal info.
+- Tip 6 (trending sounds): list 2–3 trending, kid-safe Shorts sounds in upload.md + the user message for the manual upload.
+- Tip 8 (2 a day): same switch as above — once ElevenLabs is under 1,500 credits and the free voice takes over, make 2 Kubrix Shorts per run
+  (21:00 Madrid today + 13:00 Madrid tomorrow). Each 3D episode renders ~2.4 s/frame (~45–90 min), so keep the second one short (≤45 s)
+  or a standalone with a reused set; if both can't finish in the run, ship the finished one and say so in the user message.

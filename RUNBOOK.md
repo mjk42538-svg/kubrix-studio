@@ -43,6 +43,7 @@ The user finds flat TTS too robotic, so pick the most EXPRESSIVE free option tha
 
 ## 3. Kubrix episode (3D engine)
 Series: **Monkey King, 5 parts — COMPLETE** (P1 26 Nov, P2 27 Nov, P3 28 Nov, P4 29 Nov, P5 The Palm 30 Nov; P5 ends on a monk walking up the mountain, which can lead into a Season 2 if the user wants). Next: a new multi-part story (see lessons 12–13: short recaps, strongest possible Part 1). Before building, check the channel's video list in Windsor so you never rebuild a part that is already live. After P5 start a new multi-part original story; the channel hero **Benny** (blue shirt, red scarf, teal hair streak) appears in some episodes.
+0. Read `office/growth_rules.md` (Kubrix section; user order 30 Nov 2026) and log a "Growth rules check" in the episode brief.
 1. New project `shorts/<slug>/` = copy of the previous part (`web/story.js`, `cast.js`, `mworld.js`, audio script). Shared engine files are symlinks into `shorts/bear/web/`.
 2. `python3 timing.py audio/voice.mp3 script.txt --out work` (convert to wav first) → `python3 voice_v2.py` (edit DRAMA word indices) → `python3 envelope.py`.
 3. Write shots in `web/story.js` (word-indexed; see Part 1 for every pattern). Preview: `python3 mids.py timing_v2.json` → `node render.mjs stills/a "<frames>"` → `python3 sheet.py stills/a stills/a.jpg 10 220` → LOOK at the sheet; fix blocked cameras, out-of-frame characters, blown-out poofs, too-dark shots.

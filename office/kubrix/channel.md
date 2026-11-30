@@ -14,3 +14,4 @@
 - A joke or meme beat every 3–5 s; named characters; end on a cliffhanger / "Part 2"
 - Young, expressive narrator voice (not deep "documentary" voices)
 - Original stories only; no Roblox logos/UI; no other creators' plots
+- Growth rules (user order, 30 Nov 2026): follow office/growth_rules.md (Vruuk "Shorts stuck at 1K" tips, Kubrix section) in every episode; 2 Shorts/day only once ElevenLabs credits run out
