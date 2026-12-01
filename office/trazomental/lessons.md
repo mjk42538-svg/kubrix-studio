@@ -5,3 +5,7 @@
 - 2026-11-29: First viewer comments arrived on the hand-uploaded video; the pycairo pipeline renders a 52 s Short in ~20 s, so a full re-render after QA fixes is cheap — always do the QA pass.
 - 2026-11-30: "Tu cerebro no quiere que triunfes" reached 723 views, 58.8% avg viewed (39.5 s of ~52 s), 13 likes, +2 subs: the counterintuitive "your brain is against you" hook + a concrete stat + loop ending works for this audience — keep that structure (hook that blames something unexpected, one hard number, loop).
 - 2026-11-30: Upload rate limit a third day (13:42/13:47 Madrid) — Windsor uploads on this account are unreliable whatever the hour; plan on the hand-upload fallback and send the file + text early.
+- 2026-12-01: "Tu cerebro" keeps growing (723 → 1,708 views) and its retention rose to 64.9 % — the "blame something unexpected + one hard number + loop" structure is confirmed; both new Shorts use it (crabs = blame your environment; 1 % = hard number).
+- 2026-12-01: Windsor upload_video on 126750 worked on the FIRST try for both Shorts (21:00 today + 13:00 tomorrow) — the upload path is fixed here too.
+- 2026-12-01: Free voice: Kokoro em_alex (Spanish) is fully intelligible (Scribe transcribed it word-perfect). Never run Scribe on an UPLOADED file to check it: it charged 248 + 287 credits though estimate_only said ~14.
+- 2026-12-01: Luckiest Guy has no "=" glyph (renders a square) — draw "=" with Inter or avoid it in titles. Captions now chunked to ≤5 words (_shared/frame_main.py).
