@@ -1,4 +1,8 @@
 # Stats log (newest first)
+- 2026-12-01 11:00 UTC · channel snapshot: 9,324 total views (+285 vs 30 Nov) · 28 subscribers (+3) · 9 public videos (P5 uploaded by the user 30 Nov, 22:21 Madrid, 1C2n7zn8K3g)
+  - Lifetime per video (Data API): P5 376 views / 6 likes in ~14 h · P4 278 / 4 in ~38 h · P3 784 / 8 · P2 1,232 / 25 · P1 1,354 / 39 · HUSS 1,520 · Don't Swipe 1,461 · One Wish 1,379 · Danced 1,333
+  - Last 7 days (Analytics): P1 1,352 views, 40.8% APV, +10 subs · P2 1,231, 41.0%, +4 · P3 618, 48.0% APV (37.5 s), +0 · One Wish 55.5%, +3 · Don't Swipe 54.6%, +1 · HUSS 50.1%, +4 · Danced 47.4%, +1 (P4/P5 not in rows yet)
+  - New comment: @arunakumari1917 on P5 ("THE MONKEY KING MOVIE") → replied
 - 2026-11-30 11:00 UTC · channel snapshot: 9,039 total views (+449 vs 29 Nov) · 25 subscribers (+1) · 8 public videos (P4 uploaded by the user 29 Nov, 21:51 Madrid)
   - Lifetime per video (Data API, cached): P4 241 views / 4 likes (first hours) · P3 775 / 8 · P2 1,231 / 24 · P1 1,353 / 39 · HUSS 1,519 · Don't Swipe 1,460 · One Wish 1,377 · Danced 1,333
   - Last 7 days (Analytics): P1 1,331 views, 40.7% APV (46.5 s), +10 subs · P2 1,169 views, 41.3% APV (34.9 s), +4 subs · One Wish 55.5% (48.6 s), +3 · Don't Swipe 54.4% (38.6 s), +1 · HUSS 50.2% (42.3 s), +4 · Danced 47.3% (19.1 s), +1
