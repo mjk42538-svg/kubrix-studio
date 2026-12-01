@@ -4,3 +4,6 @@ shorts/*/stills/
 shorts/*/out/*.mp4
 shorts/*/audio/*.wav
 shorts/*/render.log
+shorts/*/qa*/
+shorts/*/qa*.jpg
+shorts/*/tmpqa*
