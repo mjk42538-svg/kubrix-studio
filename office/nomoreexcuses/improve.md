@@ -1,4 +1,8 @@
 # Improvement plan: make each video better than the last (user request, 29 Nov 2026)
+
+**1 Dec 2026 (user order): new house style = office/style_refs/kinetic_red.md. Ladder below still applies inside the new style
+(the HUD/counter idea becomes a big on-screen number like the 06:00 alarm or 1-2-3 countdown; dialogue = the coach yelling).
+First kinetic-red video: focus = "match the reference style" (palette, word-by-word type, icon per line, cut rate, censored swears).**
 Rule (every run): pick ONE aspect below, push it as far as you can in today's video, and keep everything that already works.
 - Default: take the first aspect in the ladder whose Status isn't DONE. If yesterday's stats show a clear weakness
   (low average % viewed, a drop in the first 3 s, no comments), fix that aspect first.

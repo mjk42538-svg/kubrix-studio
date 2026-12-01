@@ -6,3 +6,4 @@
 - Style: counterintuitive first line, one hard truth, short punchy sentences, loopable last line, a question for comments
 - Improvement rule (user, 29 Nov 2026): read improve.md every run, improve ONE aspect per video and log it in brief.md; references in references/
 - Growth rules (user order, 30 Nov 2026): follow office/growth_rules.md (Vruuk "Shorts stuck at 1K" tips) in every video: rotate the idea, scroll-stopping first 3 s, comment trigger + subtle subscribe line, list trending sounds for the manual upload
+- **House style from the next video (user order, 1 Dec 2026): "kinetic red" — follow office/style_refs/kinetic_red.md** (red/black/cream kinetic typography, one icon per line, ~1 s cuts, angry second-person coach, swearing censored like the reference). This replaces the white-stickman-on-black look; stickmen become small props.
