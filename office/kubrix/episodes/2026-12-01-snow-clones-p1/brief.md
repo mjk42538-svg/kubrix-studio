@@ -12,4 +12,4 @@ Length: voice 72.3 s → tightened 61.1 s (1,833 frames). No recap (new series).
 5. Engagement: applied — comment trigger "Who's the real Benny? Comment." + natural follow line "Part 2 tomorrow. Follow, or the snowman wins." Description ends in a question; pinned comment in upload.md.
 6. Trending sounds: listed in upload.md (no reliable December list found; November kid-safe picks).
 7. Thumbnail: frame 0 designed as cover; cover.jpg saved.
-8. Volume: ElevenLabs had 3,031 credits before this take (≥1,500) → 1 Short today. After this take ≈1,823 left; the next run will likely be the last ElevenLabs one before switching to 2/day on the free voice.
+8. Volume: ElevenLabs had 3,031 credits before this take (≥1,500) → 1 Short today. After this run 523 left (all channels) → next run switches to the free voice and 2 Shorts/day.
