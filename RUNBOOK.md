@@ -54,6 +54,7 @@ Series: **Monkey King, 5 parts — COMPLETE** (P1 26 Nov, P2 27 Nov, P3 28 Nov, 
 7. QA: `ffmpeg -i out/ep.mp4 -vf "fps=1/1.6,scale=180:320,tile=11x6" -frames:v 1 out/qa.jpg` → look at it; fix and re-render bad shots.
 
 ## 4. Motivational episodes
+**NOMOREEXCUSES from 6 Dec 2026 (user order): style = `office/style_refs/stickman_night.md` (replaces kinetic red there) and ALTERNATE formats: GRAPHIC (no narration, music-driven stickman elimination) ↔ REFLECTION (voiceover). Two Shorts in one run = one of each. List 1 TikTok + 1 YouTube Shorts sound in every user message. If a previous Short is still pending upload (episode status.md), upload it first.**
 **House style (user order, 1 Dec 2026), both motivational channels: read `office/style_refs/kinetic_red.md` and build in that style (red/black/cream kinetic typography, one icon per line, ~1 s cuts, censored swearing). The stickman skill still guides script structure; its white-stickman visual system is replaced.**
 Use the channel's stickman skill. First research (web search) what motivational Shorts are going viral now in that language; take the structure/angle that made them explode (the "cherry on top": a counterintuitive first line, a shocking stat, a story twist, a loopable last line). Never copy text or footage; write an original script.
 **Before scripting, read `office/growth_rules.md` (user order, 30 Nov 2026: follow the Vruuk "Shorts stuck at 1K" tips on both motivational channels) and log a "Growth rules check" in brief.md.**

@@ -1,0 +1,6 @@
+- YouTube: s6RjpQoLj9U — https://www.youtube.com/watch?v=s6RjpQoLj9U — private, publish_at 2026-12-06 21:00 Madrid
+- Title: Who's Still Burning on Day 365? 🔥
+- Description: Hype, Ego, Talent, Motivation and Discipline all start with a fire. Only one is still burning on day 365. The biggest fire dies first. / Which flame are you right now? Be honest 👇 / #shorts #discipline #motivation #selfimprovement #stickman
+- Tags: discipline, motivation, discipline vs motivation, stickman animation, self improvement, consistency, day 365, hype vs discipline, motivational shorts, never give up
+- Pinned comment: "Be honest: which flame are you right now? 🔥 HYPE / EGO / TALENT / MOTIVATION / DISCIPLINE"
+- Sounds (add in the app when posting by hand): TikTok "Me And The Devil (Instrumental)" (dark, trending in December creator lists) or "Soul Is the Summit"; YouTube Shorts: search "Me And The Devil instrumental" or a slowed epic piano/phonk sound from the Shorts audio library. Keep the original audio at ~30% under it.

@@ -1,3 +1,5 @@
+**6 Dec 2026 (user order): new style office/style_refs/stickman_night.md + alternate GRAPHIC/REFLECTION. The ladder still applies inside it; next aspect: #4 story arc.**
+
 # Improvement plan: make each video better than the last (user request, 29 Nov 2026)
 
 **1 Dec 2026 (user order): new house style = office/style_refs/kinetic_red.md. Ladder below still applies inside the new style
@@ -31,7 +33,7 @@ a question hook, and a question/cliffhanger ending.
 |---|---|---|---|
 | 1 | Characters with emotion | Hero + rivals get faces (eyes, brows, mouth), arms/legs, poses, sweat/anger marks. Rivals are personified concepts with name tags (EXCUSES, COMFORT, EGO, TALENT, THE COUCH...). | DONE 30 Nov (coworkers Short; toolkit in episodes/2026-11-30-coworkers/code/render.py) |
 | 2 | Always-moving counter / HUD | A persistent on-screen meter for the whole video (DAY 1→365, HOURS, KG, FUEL %, $), changing at every beat and ending at a payoff number. | DONE 1 Dec (day-99 Short: DAY/RESULT/WALL HUD; code in episodes/2026-12-01-day99/code/render.py) |
-| 3 | One continuous world | A single illustrated setting (rooftop / gym / office at night / engine) with lights, weather and time-of-day lighting shifts to show progress. No slide-style scene swaps. | TODO (next; started 1 Dec: one wall + hero for the whole video) |
+| 3 | One continuous world | A single illustrated setting (rooftop / gym / office at night / engine) with lights, weather and time-of-day lighting shifts to show progress. No slide-style scene swaps. | DONE 6 Dec (fire Short: one night hill, rain/wind/dark/gold dawn) |
 | 4 | Story arc | Question hook → rivals mock → low point (rain, doubt labels) → turning line → letter-by-letter name reveal → cliffhanger question ending that sets up a series. | TODO |
 | 5 | Character dialogue | Short dialogue boxes with a speaker tag ("EXCUSES: Tomorrow."), fewer full-sentence captions; voiceover stays as narrator. | TODO |
 | 6 | Sound punch | Music-driven mix with hits on every counter jump and reveal; louder, punchier SFX (keep the voice clear). | TODO |

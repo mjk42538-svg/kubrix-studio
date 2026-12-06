@@ -1,0 +1,7 @@
+- NOT UPLOADED YET: Windsor said "daily YouTube upload capacity is used up, resets at midnight Pacific" (09:00 Madrid 7 Dec).
+- Hosted file: https://raw.githubusercontent.com/mjk42538-svg/kubrix-studio/1f7e5145f42451bca9abbddbd75b76613e26df23/nme_onepushup_20261207.mp4
+- Title: He Did 1 Push-Up a Day. Now He Beats All of Us.
+- Description: Everyone started January with 100 push-ups a day. He picked the most embarrassing plan in the room: one. Never zero. / What's YOUR one thing you'll do every day, no matter what? 👇 / #shorts #discipline #motivation #habits #selfimprovement
+- Tags: discipline, motivation, one push up a day, atomic habits, never zero, new year resolution, consistency, self improvement, stickman animation, motivational shorts
+- Pinned comment: "Type ONE, then drop and do one push-up. Right now. I'll see you on day 365 💪"
+- Sounds: under the voice, low: TikTok "Soul Is the Summit" or "Flower In A Hurricane"; YouTube Shorts: a soft piano/cinematic trending sound at 10–15% so the voice stays clear.

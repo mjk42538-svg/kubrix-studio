@@ -7,7 +7,12 @@
 - Checked 1 Dec: ElevenLabs Scribe transcribed both takes word-perfect (intelligible, clear Castilian), but Scribe on an UPLOADED file
   cost ~250–290 credits each (estimate said ~14) — don't use it for QA; voice.py already writes proportional word timings that are
   within ~0.1–0.3 s.
-- NOMOREEXCUSES / Kubrix (English): not chosen yet — README suggests am_puck / am_echo / am_michael / am_fenrir.
+- NOMOREEXCUSES (English), chosen 6 Dec 2026: voice `am_fenrir`, lang `en-us`, line by line, speed 0.85–1.1, pauses 0.05–0.45 s.
+  Script: nomoreexcuses/episodes/2026-12-07-onepushup/code/voice_en.py (+ lines.json). Note: the model loader expects ~/kokoro/ (symlink it).
+- Kubrix (English): not chosen yet — README suggests am_puck / am_echo / am_michael / am_fenrir.
+- Sign-up TTS sites (user asked 6 Dec): a cloud run has no browser and no inbox, so it can't create accounts; free tiers of
+  hosted TTS mostly forbid commercial use or need a card. Safest free path stays Kokoro (no account). If the user creates an
+  account themselves (e.g. Microsoft Azure Speech free F0 tier) and adds the key/connector, a run can switch to it.
 
 ## 2026-12-06 (TrazoMental)
 - User asked for a non-ElevenLabs voice. Edge TTS (speech.platform.bing.com) is blocked here. Flashloop (user's account) gemini-3-8-flash-lite-voiceover,
