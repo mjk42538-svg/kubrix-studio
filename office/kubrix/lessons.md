@@ -13,3 +13,7 @@
 12. (30 Nov data) Series parts keep viewers worse than standalone stories even at ~66 s: P2 41.3% APV vs 50–55% for One Wish / Don't Swipe / HUSS. Views also fall part by part (P1 1,353 → P2 1,231 → P3 775). Next series: shorter recaps (≤5 s, or none), and make each part's premise make sense to a brand-new viewer in line 1.
 13. (30 Nov data) Subs still come mostly from Part 1 (+10 in 7 days). The Part 1 of the next series is the most important video of the week: give it the strongest hook and push it hardest.
 14. (1 Dec data) Series fatigue is real: P4 got 278 views in ~38 h and P5 376 in ~14 h, vs ~1,200 for P1/P2. Late uploads (21:51 / 22:21 instead of 21:00) may have added to it. Close series at 3–4 parts max, and make every new Part 1 work as a standalone (Snow Clones P1, 1 Dec).
+15. (6 Dec data) Snow Clones P1 — a standalone-feeling Part 1 with a hero kid and a creepy twist — got the best APV of any Part 1 (51.5% vs 40.8% for Monkey King P1) and +6 subs from 1,231 views (0.49%). The "rule in line 1 + personal stake + twist" structure works; keep it.
+16. (6 Dec) Four days with no upload (2–5 Dec): views flatlined to the old videos' trickle. A missed day costs more than a weaker episode; ship something every day.
+17. (6 Dec, user references) The user's reference Shorts (Reddit/WritingPrompts-style "In this town…" stories) all use: a world rule in <3 s, a visible SYSTEM (counters, rule lists, phone UI), 3 quick examples on other people, the narrator as the weird exception, a loss, and a callback twist. Use this skeleton for standalones.
+

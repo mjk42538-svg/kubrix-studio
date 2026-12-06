@@ -1,4 +1,8 @@
 # Stats log (newest first)
+- 2026-12-06 18:20 UTC · per-video snapshot (no Kubrix uploads 2–5 Dec; last upload Snow Clones P1 on 1 Dec)
+  - Lifetime (Data API): Snow Clones P1 1,238 views / 27 likes / 2 comments in 5 days · P5 867 / 15 · P4 310 / 4 · P3 789 / 8 · P2 1,238 / 25 · P1 1,357 / 39 · HUSS 1,517 · Don't Swipe 1,462 · One Wish 1,395 · Danced 1,334
+  - Last 7 days (Analytics): Snow Clones P1 1,231 views, 51.5% APV (36.8 s), +6 subs, 1 share · P5 867, 43.6%, +5 · P4 309, 40.9%, +1 · P3 177, 78.3% (late trickle)
+  - Comments: none new since 1 Dec (both latest already replied)
 - 2026-12-01 11:00 UTC · channel snapshot: 9,324 total views (+285 vs 30 Nov) · 28 subscribers (+3) · 9 public videos (P5 uploaded by the user 30 Nov, 22:21 Madrid, 1C2n7zn8K3g)
   - Lifetime per video (Data API): P5 376 views / 6 likes in ~14 h · P4 278 / 4 in ~38 h · P3 784 / 8 · P2 1,232 / 25 · P1 1,354 / 39 · HUSS 1,520 · Don't Swipe 1,461 · One Wish 1,379 · Danced 1,333
   - Last 7 days (Analytics): P1 1,352 views, 40.8% APV, +10 subs · P2 1,231, 41.0%, +4 · P3 618, 48.0% APV (37.5 s), +0 · One Wish 55.5%, +3 · Don't Swipe 54.6%, +1 · HUSS 50.1%, +4 · Danced 47.4%, +1 (P4/P5 not in rows yet)
