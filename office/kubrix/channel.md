@@ -15,3 +15,5 @@
 - Young, expressive narrator voice (not deep "documentary" voices)
 - Original stories only; no Roblox logos/UI; no other creators' plots
 - Growth rules (user order, 30 Nov 2026): follow office/growth_rules.md (Vruuk "Shorts stuck at 1K" tips, Kubrix section) in every episode; 2 Shorts/day only once ElevenLabs credits run out
+- Music (user order 6 Dec 2026): niche-style bed — soft, bright, continuous piano/music box/pizzicato/strings, no kick drums, ~13 dB under the voice (shorts/bear/music_niche.py). Measured refs: centroid 1.1–2 kHz, 10–19 dB under voice.
+- Plot (user order 6 Dec 2026): every plot passes the 8-point checklist in office/kubrix/next_episode.md (mystery hook, visual rule, 3 escalating jokes, setup line, emotional core, catharsis, callback twist, self-answerable comment question).
