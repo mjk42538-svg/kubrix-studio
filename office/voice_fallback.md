@@ -20,3 +20,14 @@
 - User asked for a non-ElevenLabs voice. Edge TTS (speech.platform.bing.com) is blocked here. Flashloop (user's account) gemini-3-8-flash-lite-voiceover,
   voice Charon, Spanish style prompt: 886 credits for 886 chars (1/char), 64 s take — but the file can't be downloaded until the user allows cdn.flashloop.app.
   Today's video used Kokoro em_alex again.
+
+## 2026-12-06 — user order for the NEXT videos: a safe ElevenLabs alternative with free signup credits
+Chosen: **Microsoft Azure AI Speech, free tier F0** (500K neural characters/month, renews monthly, no charge on F0; big trusted vendor;
+Spanish-Spain neural voices). Voice for TrazoMental: `es-ES-AlvaroNeural` (male, Castilian), SSML <prosody rate> per line + <break> pauses.
+Claude cannot sign up itself (no browser/email in the cloud runs). The user has to: 1) create the free Azure account + a Speech resource on tier F0
+(region West Europe), 2) allow the domain `westeurope.tts.speech.microsoft.com` in claude.ai Settings → Capabilities, 3) give Claude the key
+(it is added to the scheduled task's prompt, never committed to git).
+Run rule: if the prompt contains AZURE_SPEECH_KEY and the domain answers, voice = Azure es-ES-AlvaroNeural via REST
+(POST https://westeurope.tts.speech.microsoft.com/cognitiveservices/v1, headers Ocp-Apim-Subscription-Key, Content-Type application/ssml+xml,
+X-Microsoft-OutputFormat riff-24khz-16bit-mono-pcm), one take, timings from silence detection per line. Otherwise Kokoro (2b).
+ElevenLabs credits reset on 23 Dec 2026 (starter plan, 40K/month).

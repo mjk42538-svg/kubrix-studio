@@ -32,6 +32,9 @@ Three YouTube channels, one Short per channel per day, all published at **21:00 
   Needs the domain `elevenlabsusercontent.com` allowed (Settings → Capabilities). If curl gets 403: tell the user that domain must be allowed, and stop.
 - Scripts: 60–75 s (≈1,100–1,300 characters). Line 1 = the strangest moment. Joke/beat every 3–5 s. End with a cliffhanger / "Part N+1. Follow so you don't miss it." (Kubrix) or a strong loop line (motivational).
 
+## 2a. TrazoMental voice while ElevenLabs is out (user order 6 Dec 2026)
+Read `office/voice_fallback.md` (6 Dec section): use Azure Speech F0 `es-ES-AlvaroNeural` when the task prompt carries the key and the domain is allowed; else 2b.
+
 ## 2b. Free voice fallback (when ElevenLabs credits run out; the user approved this)
 The user finds flat TTS too robotic, so pick the most EXPRESSIVE free option that works here:
 1. Check `office/voice_fallback.md` first: if a previous run already chose and tested an engine, reuse it (same voice every day per channel).
