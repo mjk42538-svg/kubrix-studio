@@ -9,3 +9,7 @@
 - 2026-12-01: Windsor upload_video on 126750 worked on the FIRST try for both Shorts (21:00 today + 13:00 tomorrow) — the upload path is fixed here too.
 - 2026-12-01: Free voice: Kokoro em_alex (Spanish) is fully intelligible (Scribe transcribed it word-perfect). Never run Scribe on an UPLOADED file to check it: it charged 248 + 287 credits though estimate_only said ~14.
 - 2026-12-01: Luckiest Guy has no "=" glyph (renders a square) — draw "=" with Inter or avoid it in titles. Captions now chunked to ≤5 words (_shared/frame_main.py).
+- 2026-12-06: Both Kokoro-voice Shorts (crabs, 1%) died at 1–2 views while the ElevenLabs "Tu cerebro" keeps getting views (392 in 7 d, 70.7 % viewed) — the robotic free voice likely kills retention in the first seconds; a natural voice is worth paying for.
+- 2026-12-06: Windsor upload_video: "daily YouTube upload capacity is used up" at 18:35 Madrid (resets midnight Pacific = 09:00 Madrid). Upload TrazoMental early in the day / before the other channels, or hand-upload.
+- 2026-12-06: Flashloop voiceover works (gemini-3-8-flash-lite = 1 credit/char, Charon, es) but its CDN (cdn.flashloop.app / flashloop.s3.us-east-2.amazonaws.com) is blocked here unless the user allows the domain; don't spend Flashloop credits on voice until it is allowed.
+- 2026-12-06: New user reference (snake/saw Short): real/fable story → "esto tiene nombre: efecto X" → "y tú lo haces cada día" → share CTA; glow-noir look. Engine: episodes/2026-12-06-agujeros/code/engine.py (render ~2.5 fps, 60 s ≈ 12 min incl. bloom).

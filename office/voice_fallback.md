@@ -8,3 +8,8 @@
   cost ~250–290 credits each (estimate said ~14) — don't use it for QA; voice.py already writes proportional word timings that are
   within ~0.1–0.3 s.
 - NOMOREEXCUSES / Kubrix (English): not chosen yet — README suggests am_puck / am_echo / am_michael / am_fenrir.
+
+## 2026-12-06 (TrazoMental)
+- User asked for a non-ElevenLabs voice. Edge TTS (speech.platform.bing.com) is blocked here. Flashloop (user's account) gemini-3-8-flash-lite-voiceover,
+  voice Charon, Spanish style prompt: 886 credits for 886 chars (1/char), 64 s take — but the file can't be downloaded until the user allows cdn.flashloop.app.
+  Today's video used Kokoro em_alex again.

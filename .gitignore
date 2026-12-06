@@ -7,3 +7,7 @@ shorts/*/render.log
 shorts/*/qa*/
 shorts/*/qa*.jpg
 shorts/*/tmpqa*
+office/*/episodes/*/audio/
+office/*/episodes/*/out/
+office/*/episodes/*/stills/
+office/*/episodes/*/sheet*.jpg
