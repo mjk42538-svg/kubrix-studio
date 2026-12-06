@@ -5,7 +5,7 @@
   ¿Cuál es tu agujero de bala? Te leo en comentarios 👇
   #shorts #motivacion #mentalidad #sesgodelsuperviviente #historia
 - Tags: motivacion, sesgo del superviviente, abraham wald, aviones segunda guerra mundial, mentalidad, superacion, fracaso, resiliencia, historia curiosa, shorts
-- Publish: private + publish_at 2026-12-06T21:00:00+01:00
+- Publish: private + publish_at 2026-12-07T21:00:00+01:00 (today's slot missed: Windsor cap)
 - Pinned comment (paste by hand): Los aviones con agujeros eran los que VOLVÍAN. ¿Cuál es la cicatriz de la que más orgulloso estás? ✈️
 - Trending sound (manual, YouTube app): pick a dark cinematic / slow piano sound from the Shorts sound picker's "Tendencias" tab, at low volume under the voice.
 - Cover: cover.jpg (= frame 0, "¿DÓNDE LO BLINDARÍAS?")

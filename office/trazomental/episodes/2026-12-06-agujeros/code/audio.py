@@ -19,20 +19,20 @@ music[m] += 0.25 * np.sin(2 * np.pi * 48 * t[m]) * (0.6 + 0.4 * np.sin(2 * np.pi
 # ECG beeps while the monitor is on screen (S0..S6 except flatline)
 bt = 1.3
 while bt < _P[9]:
-    if not (ws(54) < bt < _P[7]): add(beep(1000, 0.08), bt, 0.16)
+    if not (ws(31) < bt < _P[7]): add(beep(1000, 0.08), bt, 0.16)
     bt += 1 / (2.2 if _P[3] + 2 < bt < _P[5] else 1.3)
-add(beep(1000, 1.3), ws(54), 0.18)                                   # flatline
+add(beep(1000, 1.3), ws(31), 0.18)                                   # flatline
 add(boom(1.4), 0.0, 1.0); burst(0.05, 12, 0.065, 0.5)                # cover: hit + machine-gun
 for k in (1, 3, 4, 5, 6, 7, 9, 10, 11, 13, 15, 17, 18): add(WH, _P[k] - 0.3, 0.4)
-add(pop(600), ws(16) - 0.1, 0.5); add(pop(500), ws(21) - 0.1, 0.4)
-add(scratch(), ws(34) - 0.12, 0.6); add(boom(1.2), ws(34) - 0.05, 0.9)
+add(pop(600), ws(11) - 0.1, 0.5); add(pop(500), ws(14) - 0.1, 0.4)
+add(scratch(), ws(18) - 0.12, 0.6); add(boom(1.2), ws(18) - 0.05, 0.9)
 for k in range(5): add(pop(900 + 120 * k), _P[4] + 0.25 + 0.22 * k, 0.45)
-add(pop(300), ws(49) - 0.05, 0.6); whistle(ws(52), 1.6, 0.4); add(boom(1.6), ws(54) - 0.05, 1.0)
+add(pop(300), ws(27) - 0.05, 0.6); whistle(ws(30), 1.6, 0.4); add(boom(1.6), ws(33) - 0.05, 1.0)
 add(boom(0.9), _P[9] - 0.1, 0.7)
-for i in (89, 90, 92, 95, 99): add(pop(350), ws(i) - 0.1, 0.5)
-add(boom(0.7), ws(103) - 0.1, 0.5)
-rise(ws(105), ws(113) - ws(105), 0.35); add(boom(1.6), ws(113) - 0.05, 1.0)
-add(pop(800), ws(121) - 0.1, 0.4); add(pop(400), ws(124) - 0.1, 0.4); add(WH, ws(125), 0.6)
+for i in (50, 52, 54, 55, 56): add(pop(350), ws(i) - 0.1, 0.5)
+add(boom(0.7), ws(60) - 0.1, 0.5)
+rise(ws(61), ws(66) - ws(61), 0.35); add(boom(1.6), ws(66) - 0.05, 1.0)
+add(pop(800), ws(72) - 0.1, 0.4); add(pop(400), ws(73) - 0.1, 0.4); add(WH, ws(74), 0.6)
 add(pop(1200), _P[17], 0.5); add(boom(0.8), _P[18] - 0.1, 0.5)
 add(boom(1.0), D['duration'] - 0.05, 0.6)
 exec(open('../_shared/audio_tail.py').read())

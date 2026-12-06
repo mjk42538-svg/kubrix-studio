@@ -27,7 +27,7 @@ def S0(cr, t):   # cover + bullets
 def S1(cr, t):   # the generals' plan
     t0 = P[1]
     plane(cr, 540, 690, 0.95, 0, 1, holes=24)
-    plane_a = ease(t, ws(16) - 0.1, 0.35)
+    plane_a = ease(t, ws(11) - 0.1, 0.35)
     if plane_a > 0:
         cr.save(); cr.translate(540, 690); cr.scale(0.95, 0.95); cr.translate(-540, -690)
         for (ax, ay, ar) in ARMOR_BAD:
@@ -43,16 +43,16 @@ def S2(cr, t):   # Wald says no
     cr.save(); cr.translate(540, 640); cr.scale(0.72, 0.72); cr.translate(-540, -640)
     plane(cr, 540, 640, 1.0, 0, 1, holes=24, armor=ARMOR_BAD, armor_a=1.0)
     cr.restore()
-    xa = ease(t, ws(34) - 0.1, 0.18)
+    xa = ease(t, ws(18) - 0.1, 0.18)
     if xa > 0:
         L = 330 * xa
         for sgn in (1, -1):
             cr.new_path(); cr.move_to(540 - L, 640 - sgn * L); cr.line_to(540 + L, 640 + sgn * L); cr.set_line_cap(cairo.LINE_CAP_ROUND); stroke(cr, RED, 1, 30)
     for k, x in enumerate((640, 800, 950)):
-        figure(cr, x, 1235, 210, GRAY, 1, cap=True, lean=-0.06 * ease(t, ws(34), 0.3))
+        figure(cr, x, 1235, 210, GRAY, 1, cap=True, lean=-0.06 * ease(t, ws(18), 0.3))
     wx = lerp(-150, 300, ease(t, t0, 0.6))
     figure(cr, wx, 1235, 250, WHITE, 1, glasses=True)
-    ecg(cr, t, 150, fast=t > ws(33)); label(cr, 'ABRAHAM WALD · MATEMÁTICO', 262, ease(t, t0, 0.3), red_word='WALD')
+    ecg(cr, t, 150, fast=t > ws(17)); label(cr, 'ABRAHAM WALD · MATEMÁTICO', 262, ease(t, t0, 0.3), red_word='WALD')
 
 def S3(cr, t):   # armor where there are NO holes
     t0 = P[4]
@@ -75,29 +75,29 @@ def S4(cr, t):   # those planes came back
     ecg(cr, t, 150); label(cr, 'LOS QUE VOLVIERON', 262, ease(t, t0, 0.3))
 
 def S5(cr, t):   # engine hit: none came back
-    t0 = P[6]; fall = ease(t, ws(52), 1.6)
+    t0 = P[6]; fall = ease(t, ws(30), 1.6)
     x = 540 + 260 * fall ** 1.5; y = 900 - 200 * ease(t, t0, 1.2) + 700 * fall ** 2
     rot = 2.4 * fall ** 1.4; s = 0.95 * (1 - 0.55 * fall)
     for k in range(18):   # smoke trail
         tt = t - k * 0.09
-        if tt < ws(49): break
-        sx = 540 + 260 * ease(tt, ws(52), 1.6) ** 1.5 - 120 * math.sin(rot); sy = 900 - 200 * ease(tt, t0, 1.2) + 700 * ease(tt, ws(52), 1.6) ** 2 + 70 + k * 14
+        if tt < ws(27): break
+        sx = 540 + 260 * ease(tt, ws(30), 1.6) ** 1.5 - 120 * math.sin(rot); sy = 900 - 200 * ease(tt, t0, 1.2) + 700 * ease(tt, ws(30), 1.6) ** 2 + 70 + k * 14
         cr.new_path(); cr.arc(sx - 100, sy, 16 + k * 2.2, 0, 2 * math.pi); fill(cr, GRAY, 0.5 * (1 - k / 18))
-    plane(cr, x, y, s, rot, 1 - 0.4 * fall, hit_engine=1 if t > ws(49) - 0.05 else None)
-    ecg(cr, t, 150, flat=t > ws(54)); label(cr, 'IMPACTO EN EL MOTOR', 262, ease(t, t0, 0.3), red_word='MOTOR')
-    ca = ease(t, ws(54), 0.2)
+    plane(cr, x, y, s, rot, 1 - 0.4 * fall, hit_engine=1 if t > ws(27) - 0.05 else None)
+    ecg(cr, t, 150, flat=t > ws(31)); label(cr, 'IMPACTO EN EL MOTOR', 262, ease(t, t0, 0.3), red_word='MOTOR')
+    ca = ease(t, ws(33), 0.2)
     if ca > 0:
         text(cr, 'VOLVIERON', 540, 600, 70, WHITE, ca, 'DejaVu Sans Mono', True)
-        text(cr, '0', 540, 800, 300 * (0.8 + 0.2 * spring(t, ws(54), 9, 14)), RED, ca, 'Anton', False)
+        text(cr, '0', 540, 800, 300 * (0.8 + 0.2 * spring(t, ws(33), 9, 14)), RED, ca, 'Anton', False)
 
 def S6(cr, t):   # holes = proof you can take a hit and keep flying
     t0 = P[7]
     for k in range(10):   # speed lines
         yy_ = (k * 197 + t * 900) % 1500 + 200; xx_ = 120 + (k * 331) % 840
         cr.new_path(); cr.move_to(xx_, yy_); cr.line_to(xx_, yy_ + 90); stroke(cr, GRAY, 0.6, 3)
-    up = ease(t, ws(73), 1.4)
+    up = ease(t, ws(43), 1.4)
     plane(cr, 540 + 6 * math.sin(t * 2), 820 - 260 * up, 1.2 - 0.25 * up, 0, 1, holes=24)
-    g = ease(t, ws(65) - 0.1, 0.4)
+    g = ease(t, ws(38) - 0.1, 0.4)
     if g > 0:
         cr.save(); cr.translate(540 + 6 * math.sin(t * 2), 820 - 260 * up); s = 1.2 - 0.25 * up; cr.scale(s, s)
         for k, (hx, hy) in enumerate(HOLES):
@@ -114,9 +114,9 @@ def S7(cr, t):   # named effect
     text(cr, 'LO QUE VES', 540, 720, 34, WHITE, ease(t, t0 + 0.3, 0.3), 'DejaVu Sans Mono', True, spacing=4)
     for k in range(9):
         x = 230 + (k % 3) * 310; y = 860 + (k // 3) * 120
-        a = ease(t, t0 + 0.9 + 0.12 * k, 0.3)
+        a = ease(t, t0 + 0.45 + 0.07 * k, 0.25)
         if a > 0: plane_outline(cr, x, y, 0.2, a)
-    text(cr, 'LO QUE NO VES', 540, 1185, 34, RED, ease(t, t0 + 1.8, 0.3), 'DejaVu Sans Mono', True, spacing=4)
+    text(cr, 'LO QUE NO VES', 540, 1185, 34, RED, ease(t, t0 + 1.0, 0.3), 'DejaVu Sans Mono', True, spacing=4)
 
 def spotlight(cr, x, a=1.0):
     pat = cairo.LinearGradient(0, 300, 0, 1240); pat.add_color_stop_rgba(0, 1, 1, 1, 0.0); pat.add_color_stop_rgba(1, 1, 1, 1, 0.13 * a)
@@ -129,11 +129,11 @@ def S8(cr, t):   # you
     figure(cr, 540, 1240, 380 * (0.9 + 0.1 * spring(t, t0, 8, 12)), WHITE)
     label(cr, 'TÚ', 262, ease(t, t0, 0.3))
 
-BUBBLES = [('NO.', 90), ('SUSPENSO', 92), ('RECHAZADO', 95), ('NO ERES SUFICIENTE', 99)]
+BUBBLES = [('NO.', 52), ('SUSPENSO', 54), ('RECHAZADO', 55), ('NO ERES SUFICIENTE', 56)]
 def S9(cr, t):   # scars, failures, every "no"
     t0 = P[11]; spotlight(cr, 540, 0.8)
-    marks = sum(1 for i in (89, 90, 92, 94, 97, 99) if t > ws(i))
-    weak = ease(t, ws(103), 0.6)
+    marks = sum(1 for i in (50, 52, 54, 55, 56) if t > ws(i))
+    weak = ease(t, ws(60), 0.6)
     figure(cr, 540, 1240, 380 * (1 - 0.12 * weak), tuple(lerp(c, g, weak) for c, g in zip(WHITE, (0.55, 0.55, 0.57))), marks=marks)
     pos = [(250, 560), (820, 650), (260, 800), (540, 440)]
     for k, ((s_, wi), (bx, by)) in enumerate(zip(BUBBLES, pos)):
@@ -148,7 +148,7 @@ def S9(cr, t):   # scars, failures, every "no"
     label(cr, 'TUS CICATRICES', 262, ease(t, t0, 0.3), red_word='CICATRICES')
 
 def S10(cr, t):  # every mark = you came back
-    t0 = P[13]; hit = ws(113)
+    t0 = P[13]; hit = ws(66)
     b = ease(t, hit - 0.05, 0.3)
     if b > 0:
         cr.save(); cr.translate(540, 1000); cr.rotate(t * 0.15)
@@ -167,13 +167,13 @@ def S11(cr, t):  # those who never take off
     for k, x in enumerate((230, 400, 570)):
         figure(cr, x, 1240, 200, GRAY, ease(t, t0 + 0.1 * k, 0.3), sy=0.62)
     plane(cr, 830, 1100, 0.42, -0.4, 0.55, col=GRAY)
-    a1 = ease(t, ws(121) - 0.1, 0.25)
+    a1 = ease(t, ws(72) - 0.1, 0.25)
     if a1 > 0:
         rrect(cr, 210, 860, 420, 76, 12); stroke(cr, GRAY, a1, 3); text(cr, '0 RASGUÑOS', 420, 898, 40, WHITE, a1, 'DejaVu Sans Mono', True)
-    a2 = ease(t, ws(124) - 0.1, 0.25)
+    a2 = ease(t, ws(73) - 0.1, 0.25)
     if a2 > 0:
         rrect(cr, 210, 960, 420, 76, 12); stroke(cr, RED, a2, 3); text(cr, '0 VUELOS', 420, 998, 40, RED, a2, 'DejaVu Sans Mono', True)
-        u = ease(t, ws(125), 1.6)
+        u = ease(t, ws(74), 1.6)
         plane(cr, lerp(-200, 1250, u), lerp(700, 420, u), 0.45, 1.25, 1, holes=24)
     label(cr, 'LOS QUE NUNCA DESPEGAN', 262, ease(t, t0, 0.3), red_word='NUNCA')
 
@@ -198,7 +198,7 @@ def S13(cr, t):  # share
     cr.set_line_cap(cairo.LINE_CAP_ROUND); stroke(cr, WHITE, a, 70)
     cr.new_path(); cr.move_to(110, -230); cr.line_to(260, -120); cr.line_to(110, -10); cr.close_path(); fill(cr, WHITE, a)
     cr.restore()
-    figure(cr, 540, 1240, 220, WHITE, ease(t, ws(141), 0.3), marks=6, mark_glow=0.6)
+    figure(cr, 540, 1240, 220, WHITE, ease(t, ws(83), 0.3), marks=6, mark_glow=0.6)
     label(cr, 'ENVÍASELO', 262, a, red_word='ENVÍASELO')
 
 def SLOOP(cr, t):  # last beat = first image (loop)
@@ -207,6 +207,6 @@ def SLOOP(cr, t):  # last beat = first image (loop)
 SCENES[:] = [(0, S0), (P[1] - 0.15, S1), (P[3] - 0.15, S2), (P[4] - 0.15, S3), (P[5] - 0.15, S4), (P[6] - 0.15, S5),
              (P[7] - 0.15, S6), (P[9] - 0.15, S7), (P[10] - 0.12, S8), (P[11] - 0.12, S9), (P[13] - 0.15, S10),
              (P[15] - 0.15, S11), (P[17] - 0.15, S12), (P[18] - 0.15, S13), (DUR - 0.05, SLOOP)]
-FLASH[:] = [(ws(34) - 0.05, 0.7, 0.9), (ws(54) - 0.05, 0.8, 0.9), (P[9] - 0.1, 0.6, 0.6), (ws(113) - 0.05, 0.9, 1.0), (ws(103) - 0.1, 0.5, 0.4)]
-SHAKE[:] = [(0, 0.35, 14), (ws(34) - 0.05, 0.35, 18), (ws(54) - 0.05, 0.4, 16), (ws(113) - 0.05, 0.4, 14)]
+FLASH[:] = [(ws(18) - 0.05, 0.7, 0.9), (ws(33) - 0.05, 0.8, 0.9), (P[9] - 0.1, 0.6, 0.6), (ws(66) - 0.05, 0.9, 1.0), (ws(60) - 0.1, 0.5, 0.4)]
+SHAKE[:] = [(0, 0.35, 14), (ws(18) - 0.05, 0.35, 18), (ws(33) - 0.05, 0.4, 16), (ws(66) - 0.05, 0.4, 14)]
 if __name__ == '__main__': main()
