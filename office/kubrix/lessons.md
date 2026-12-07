@@ -17,3 +17,4 @@
 16. (6 Dec) Four days with no upload (2–5 Dec): views flatlined to the old videos' trickle. A missed day costs more than a weaker episode; ship something every day.
 17. (6 Dec, user references) The user's reference Shorts (Reddit/WritingPrompts-style "In this town…" stories) all use: a world rule in <3 s, a visible SYSTEM (counters, rule lists, phone UI), 3 quick examples on other people, the narrator as the weird exception, a loss, and a callback twist. Use this skeleton for standalones.
 
+18. (7 Dec data) The free Kokoro voice did not kill the start: Swipe (standalone, visible system, sister stake) hit 1,264 views in ~13 h even though it went out late (22:07 Madrid) — the fastest first day since Monkey King P2. Keep shipping daily on the free voice rather than skipping days.

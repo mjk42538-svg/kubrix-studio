@@ -1,0 +1,13 @@
+# Brief — 2026-12-07 · THE HUSH Part 1 (Horror Town, Series 1)
+- Direction: user order 7 Dec (office/kubrix/horror_direction.md). Town: HOLLOWBROOK (sign on the plaza arch). Creature: the Hushers (ORIGINAL design — cracked white porcelain, smooth eyeless/mouthless mask, long clicking fingers, blue chest crack that brightens with sound). Uses the famous "make a sound and they come" RULE only; no owned creature look-alike.
+- The task prompt said "Monkey King Part 2 next" — stale (P2 live since 27 Nov; Monkey King complete 30 Nov). Followed RUNBOOK + horror_direction.md instead.
+- Voice: ElevenLabs had 4 credits left → free Kokoro am_puck (RUNBOOK 2b), line by line, 53.4 s.
+- Story: hook rule (<3 s) → town name → creature reveal + name card → 3 silent-town examples (socks over shoes, sign language class, mayor taped — joke beat) → Henderson's shovel scrape → Husher behind him → he freezes, it leaves → RULE card → Benny's stake: Mia hiccups when scared (setup) → blackout → fingers clicking at the window → "And then…" silence → HIC! → crack blazes. Cliffhanger + comment question + "Part two, follow".
+## 8-point plot checklist
+1 mystery hook ✅ creature on screen at frame 0 · 2 visual rule ✅ NOISE meter HUD + blue crack brightens with sound · 3 escalating beats ✅ town → Henderson → our window · 4 setup line ✅ "when Mia gets scared, she hiccups" · 5 emotional core ✅ Benny protecting his little sister · 6 catharsis — saved for P4 (town wins) · 7 callback twist ✅ the hiccup pays off at the climax · 8 self-answerable comment Q ✅ "Could you stay silent for a whole winter?"
+## Kid-safe check
+No blood/gore/weapons/deaths on screen; "end your life" said once in the hook (allowed wording); nobody is taken in P1.
+## Growth rules check (office/growth_rules.md, Kubrix section)
+1 warm-up: n/a (channel posts) · 2 different idea: ✅ first horror episode, new creature, new format vs yesterday's superpower standalone · 3 study viral: no new web research this run (used the 6 Dec reference analysis: rule <3 s, visible system, 3 examples, stake, twist) · 4 first 3 s: ✅ frame 0 = Husher behind terrified Benny + "DON'T MAKE A SOUND" + arrow + boom on frame 1 · 5 engagement: ✅ comment question + natural "Follow, so you don't miss it" · 6 trending sounds: listed in upload.md (manual) · 7 thumbnail: ✅ frame 0 = cover.jpg · 8 two a day: free voice → rule says 2 Kubrix Shorts; this run shipped ONE (3D render ~35 min + fixes); second not made.
+## Improve-one-aspect focus (improve.md)
+VISIBLE SYSTEM: an on-screen NOISE meter (green→red, DANGER flash) that spikes on every sound (scrape, hiccup, clicks) and maxes out at the climax.
