@@ -35,3 +35,7 @@ ElevenLabs credits reset on 23 Dec 2026 (starter plan, 40K/month).
 ## 2026-12-07 (TrazoMental)
 - ElevenLabs 4 credits left (resets 23 Dec). No AZURE_SPEECH_KEY in the task prompt; westeurope.tts.speech.microsoft.com and cdn.flashloop.app still 403 at the proxy.
   Used Kokoro em_alex for both Shorts (lines × speed 1.07, pauses × 0.8 → ~59 s each).
+
+## 2026-12-07 — Kubrix dialogue voices (Kokoro, remake of The Hush)
+Narrator am_puck; quoted lines in their own voice via the 4th field of lines.json ([text, speed, pause, voice, shown_text]):
+Dad am_michael · Mayor am_fenrir · Mia af_sky. Script: shorts/hush2/voice_kokoro.py (writes word timings with the voice → captions coloured per speaker).

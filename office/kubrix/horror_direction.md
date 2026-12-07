@@ -49,3 +49,7 @@ click, and a glowing blue crack down the chest that BRIGHTENS when they hear sou
 Later series ideas (same town): a Wendigo in the forest that copies voices ("don't answer if it sounds like Mom"); Bloody Mary in
 the school mirror; Krampus on Christmas Eve (perfect for the week of 24 Dec); Mothman over the bridge; shadow people that move
 only when the lights are off.
+
+## Update 7 Dec (afternoon, user order): episode FORMAT now follows office/kubrix/refs_7dec/analysis.md
+Full 2:00–2:30 episodes with a resolution where the town wins + a twist sting; the 4-part Hush plan was compressed into one episode
+(remake). Its twist — Mia: "Benny… one of them followed me home." — is the seed of the next episode (a Husher inside the house).

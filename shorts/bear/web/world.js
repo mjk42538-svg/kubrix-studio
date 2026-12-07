@@ -52,8 +52,11 @@ const plaza = mesh(new THREE.CylinderGeometry(19, 19, 0.16, 48), plastic('#8c96a
 mesh(new THREE.CylinderGeometry(17.5, 17.5, 0.18, 48), plastic('#f4f7fc', { rough: 0.8, map: snowTex }), [0, 0.06, -20]).castShadow = false;
 
 // ---------- props ----------
-const WIN = glow('#ffc76b', 2.6), WIN2 = glow('#ffd590', 2.0);
-const BULBS = ['#ff4a4a', '#4aff7a', '#ffd84a', '#4ab8ff', '#ff6ae0'].map(c => glow(c, 4));
+export const WIN = glow('#ffc76b', 2.6), WIN2 = glow('#ffd590', 2.0);
+export const BULBS = ['#ff4a4a', '#4aff7a', '#ffd84a', '#4ab8ff', '#ff6ae0'].map(c => glow(c, 4));
+export const LAMPB = glow('#ffd28a', 5);
+// town power: 1 = normal, 0 = blackout (windows, string lights, street lamps)
+export function townPower(k) { WIN.emissiveIntensity = 2.6 * k; WIN2.emissiveIntensity = 2.0 * k; for (const b of BULBS) b.emissiveIntensity = 4 * k; LAMPB.emissiveIntensity = 5 * k; WIN.color.set(k > 0.5 ? '#ffc76b' : '#2a2f3e'); WIN2.color.set(k > 0.5 ? '#ffd590' : '#262b38'); LAMPB.color.set(k > 0.5 ? '#ffd28a' : '#3a3a40'); }
 export function pine(x, z, s = 1, parent = scene) {
   const g = group([x, 0, z], parent); g.scale.setScalar(s); g.rotation.y = hash(x * 3 + z) * 6;
   part(0.7, 2.2, 0.7, P('#5b3d2b'), [0, 1.1, 0], 0.1, g);
@@ -64,7 +67,7 @@ export function pine(x, z, s = 1, parent = scene) {
 export function streetLamp(x, z, parent = scene) {
   const g = group([x, 0, z], parent); const pm = plastic('#2b2f3a', { rough: 0.35, metal: 0.4 });
   part(0.35, 7.5, 0.35, pm, [0, 3.75, 0], 0.08, g); part(0.7, 0.4, 0.7, pm, [0, 0.2, 0], 0.08, g);
-  part(1.2, 0.3, 1.2, pm, [0, 7.7, 0], 0.08, g); const b = part(0.85, 0.9, 0.85, glow('#ffd28a', 5), [0, 7.05, 0], 0.1, g); b.castShadow = false; part(1.0, 0.25, 1.0, SNOW, [0, 7.95, 0], 0.1, g);
+  part(1.2, 0.3, 1.2, pm, [0, 7.7, 0], 0.08, g); const b = part(0.85, 0.9, 0.85, LAMPB, [0, 7.05, 0], 0.1, g); b.castShadow = false; part(1.0, 0.25, 1.0, SNOW, [0, 7.95, 0], 0.1, g);
   return g;
 }
 const DOORS = ['#8a3b2e', '#2e5a8a', '#3b7a46', '#7a2e6a'];
@@ -111,6 +114,15 @@ export const henHouse = house(-24, -38, 0, { color: '#5f8fc4', roof: '#3a3f5a', 
 export const HEN = [-24, 0, -28];
 house(30, 24, PI, { color: '#e2b04a' }); house(-30, 24, PI, { color: '#6aa36f' });
 for (let x = -100; x <= 100; x += 14) { streetLamp(x, -7.6); streetLamp(x + 7, 7.6); }
+// cleared main road (engine upgrade 7 Dec): asphalt, dashed yellow lane line, sidewalks with curbs, snow banks, picket fences
+export const street = group([0, 0, 0]);
+{ const asph = plastic('#3b3f4a', { rough: 0.85 }), side = plastic('#b9bcc4', { rough: 0.8 }), yel = plastic('#f2c230', { rough: 0.6, emissive: '#f2c230', ei: 0.15 }), fence = P('#f4f1ea');
+  const r = part(220, 0.06, 10, asph, [0, 0.03, 0], 0.02, street); r.castShadow = false;
+  for (let x = -108; x <= 108; x += 6) { const d = part(3, 0.02, 0.28, yel, [x, 0.07, 0], 0.01, street); d.castShadow = false; }
+  for (const zs of [-1, 1]) { const sw = part(220, 0.28, 2.6, side, [0, 0.14, zs * 6.3], 0.05, street); sw.castShadow = false; part(220, 0.32, 0.25, P('#9a9da6'), [0, 0.16, zs * 5.05], 0.04, street).castShadow = false;
+    for (let x = -105; x <= 105; x += 15) { const sb = mesh(new THREE.SphereGeometry(1, 10, 8), SNOW, [x + hash(x) * 4, 0.1, zs * 4.6], street); sb.scale.set(2.2 + hash(x + 1) * 1.5, 0.45, 0.5); sb.castShadow = false; }
+    for (let x = -100; x <= 100; x += 1.1) { const hx = ((x + 96) % 17 + 17) % 17; if (Math.abs(x) < 26 || (hx > 3 && hx < 6.5)) continue; part(0.28, 1.5, 0.12, fence, [x, 0.75, zs * 8.6], 0.05, street); }
+    for (let x = -100; x <= 100; x += 17) { if (Math.abs(x) < 26) continue; for (const y of [0.5, 1.15]) part(17, 0.14, 0.1, fence, [x + 8.5, y, zs * 8.6], 0.03, street); } } }
 // forest ring
 for (let i = 0; i < 260; i++) { const a = hash(i) * PI * 2, r = 70 + hash(i + 50) * 120; const x = Math.cos(a) * r, z = Math.sin(a) * r - 20; if (Math.abs(z) < 26 && Math.abs(x) < 110) continue; pine(x, z, 0.9 + hash(i + 3) * 0.9); }
 for (const [x, z, s] of [[-18, -42, 1.1], [16, -44, 1.3], [-24, -8.5, 0.8], [22, -9, 0.75], [-12, -45, 0.9], [10, -47, 1.0], [40, -10, 0.9], [-45, -8.8, 0.85]]) pine(x, z, s);
