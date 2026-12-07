@@ -1,0 +1,7 @@
+- Uploaded DoQLD9eGmO4 (private, scheduled 2026-12-08 13:00 Madrid) — https://www.youtube.com/watch?v=DoQLD9eGmO4
+- Hosted file: https://raw.githubusercontent.com/mjk42538-svg/kubrix-studio/88df6f1b015eacc6d8449e5c187e604b0cca193f/nme_goup_20261208.mp4
+- Title: Only One Reached the Top. Wait for the Ending 👀
+- Description: 5 climbers. 1 cliff. 365 days. Comfort stayed on the couch, Motivation slipped, Ego showed off, Talent took a nap... and someone was already waiting at the top. / Who do YOU think is up there? Guess below 👇 (Part 2 soon) / #shorts #discipline #motivation #stickman #selfimprovement
+- Tags: discipline, motivation, stickman animation, we could stay here or we could go up, discipline vs motivation, self improvement, never give up, motivational shorts, comfort zone, who reaches the top
+- Pinned comment: "Who's waiting at the top? 👀 Wrong answers only... or the right one. Best guess gets revealed in Part 2."
+- Sounds: TikTok — the trending spoken "We could stay here or we could go up" original sound (cluberich) over the first seconds (note: it contains profanity) or "Careful Consideration" (Jon Bjork); YouTube Shorts — a dark cinematic/piano trending sound at low volume.

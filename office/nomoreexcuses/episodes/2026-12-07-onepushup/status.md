@@ -1,1 +1,1 @@
-Built. Upload FAILED (Windsor daily YouTube upload capacity used up). Next run: upload it FIRST (publish at the next free slot: 7 Dec 21:00 if the run is before 20:30, otherwise as the 13:00 slot of the following day) unless the user already posted it by hand.
+UPLOADED 7 Dec run: XpuGsGo_0Xw (private, scheduled 2026-12-07 21:00 Madrid) — https://www.youtube.com/watch?v=XpuGsGo_0Xw
