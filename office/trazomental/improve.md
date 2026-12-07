@@ -4,3 +4,6 @@ Each video improves ONE aspect (render, animation engine, titles, captions, rete
   ECG HUD, mono labels, 1–3 word captions. Base for next videos: copy code/engine.py.
 - Next candidates: (a) captions: word-by-word slam + per-word highlight synced to real timings; (b) retention: a visible "question" planted at 0–3 s
   and paid off at the end + progress HUD; (c) animation: figure limbs/poses (arms pointing, walking) like the ref's horse/snake motion.
+- 2026-12-07 (amedias) · retention → (b) done: "TAREA" progress HUD under the captions that freezes at 99 %, open question at 0 s paid off later, final line cut mid-sentence as the loop.
+- 2026-12-08 (bannister) · animation → (c) done: `runner()` limbed figure with run cycle + standing pose, shattering brick `wall()`, `stopwatch()` (2026-12-08-bannister/code/scenes.py).
+- Next candidates: (a) captions word-by-word slam with real timings (needs better timings than Kokoro's proportional split — try aligning with silence detection per word); (d) sound: a real music bed with a melody, not just the drone.

@@ -31,3 +31,7 @@ Run rule: if the prompt contains AZURE_SPEECH_KEY and the domain answers, voice 
 (POST https://westeurope.tts.speech.microsoft.com/cognitiveservices/v1, headers Ocp-Apim-Subscription-Key, Content-Type application/ssml+xml,
 X-Microsoft-OutputFormat riff-24khz-16bit-mono-pcm), one take, timings from silence detection per line. Otherwise Kokoro (2b).
 ElevenLabs credits reset on 23 Dec 2026 (starter plan, 40K/month).
+
+## 2026-12-07 (TrazoMental)
+- ElevenLabs 4 credits left (resets 23 Dec). No AZURE_SPEECH_KEY in the task prompt; westeurope.tts.speech.microsoft.com and cdn.flashloop.app still 403 at the proxy.
+  Used Kokoro em_alex for both Shorts (lines × speed 1.07, pauses × 0.8 → ~59 s each).
