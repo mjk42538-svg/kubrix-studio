@@ -1,4 +1,8 @@
 # Stats log (newest first)
+- 2026-12-08 10:45 UTC · channel snapshot: 12,784 total views (+1,274 vs 7 Dec) · 33 subscribers (+0) · 11 public videos (no Kubrix video went public on 7 Dec: the Hush remake was never uploaded; the 53 s version q2qLIwmUdow is unlisted)
+  - Lifetime (Data API): Swipe 1,279 views / 15 likes in ~37 h (1,264 at ~13 h → stalled after day 1) · Snow Clones P1 1,239 / 27 / 2 comments · HUSS 1,517 · Don't Swipe 1,462 · One Wish 1,396 · P1 1,358 · Danced 1,334 · P2 1,238 · P5 869 · P3 789 · P4 310
+  - Last 7 days (Analytics; Swipe not in rows yet): Snow Clones P1 1,238 views, 51.4% APV (36.7 s), +6 subs, 1 share · P5 493, 37.6%, +1 · P4 33, 42.2%
+  - Comments: none new
 - 2026-12-07 11:00 UTC · channel snapshot: 11,510 total views · 33 subscribers (+5 vs 1 Dec) · 11 public videos
   - Lifetime (Data API): Swipe (OgfESI1vSpw, uploaded by the user 6 Dec 22:07 Madrid) 1,264 views / 15 likes / 0 comments in ~13 h · Snow Clones P1 1,239 / 27 · P5 869 / 15 · P4 310 / 4 · P3 789 / 8 · P2 1,238 / 25 · P1 1,357 / 39 · HUSS 1,517 · Don't Swipe 1,462 · One Wish 1,395 · Danced 1,334
   - Last 7 days (Analytics; Swipe not in rows yet): Snow Clones P1 1,235 views, 51.4% APV (36.7 s), +6 subs, 1 share · P5 867, 43.5%, +5 · P4 74, 43.0%

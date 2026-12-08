@@ -1,0 +1,6 @@
+frames/
+stills/
+out/*.mp4
+audio/*.wav
+render_*.log
+node_modules
