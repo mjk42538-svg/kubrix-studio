@@ -39,3 +39,6 @@ ElevenLabs credits reset on 23 Dec 2026 (starter plan, 40K/month).
 ## 2026-12-07 — Kubrix dialogue voices (Kokoro, remake of The Hush)
 Narrator am_puck; quoted lines in their own voice via the 4th field of lines.json ([text, speed, pause, voice, shown_text]):
 Dad am_michael · Mayor am_fenrir · Mia af_sky. Script: shorts/hush2/voice_kokoro.py (writes word timings with the voice → captions coloured per speaker).
+
+## 2026-12-08 (NOMOREEXCUSES)
+- ElevenLabs 4 credits left. Kokoro am_fenrir narrator + dialogue voices am_puck (crowd), am_michael (friend), am_echo (hero) via lines.json fields 4/5 (episodes/2026-12-08-jan1/code/voice_en.py).

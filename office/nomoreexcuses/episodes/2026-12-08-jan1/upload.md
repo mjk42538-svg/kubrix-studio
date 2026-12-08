@@ -1,0 +1,7 @@
+- Uploaded -eU2FDWwKWI (private, scheduled 2026-12-08 21:00 Madrid) — https://www.youtube.com/watch?v=-eU2FDWwKWI
+- Hosted file: https://raw.githubusercontent.com/mjk42538-svg/kubrix-studio/5758a02356b602c7222f4780038f8046f02fe148/nme_jan1_20261208.mp4
+- Title: Starting on January 1st Is a Trap. Here's Why.
+- Description: Millions wait for January 1st. Most quit by Quitter's Day. He started on a random Tuesday in December, and when the crowd showed up, he was already warmed up. / What day are YOU starting? Be honest 👇 / #shorts #motivation #discipline #newyearsresolution #selfimprovement
+- Tags: motivation, discipline, new years resolution, quitters day, start today, stickman animation, motivational shorts, self improvement, discipline vs motivation, new year new me
+- Pinned comment: "I'm checking on everyone on Quitter's Day 👀 Comment your start date so I know who to check on."
+- Sounds: TikTok — "Careful Consideration" (Jon Björk) under the voice at low volume; YouTube Shorts — a soft dark piano/cinematic trending sound at low volume.
