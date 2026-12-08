@@ -7,3 +7,5 @@ Each video improves ONE aspect (render, animation engine, titles, captions, rete
 - 2026-12-07 (amedias) · retention → (b) done: "TAREA" progress HUD under the captions that freezes at 99 %, open question at 0 s paid off later, final line cut mid-sentence as the loop.
 - 2026-12-08 (bannister) · animation → (c) done: `runner()` limbed figure with run cycle + standing pose, shattering brick `wall()`, `stopwatch()` (2026-12-08-bannister/code/scenes.py).
 - Next candidates: (a) captions word-by-word slam with real timings (needs better timings than Kokoro's proportional split — try aligning with silence detection per word); (d) sound: a real music bed with a melody, not just the drone.
+- 2026-12-08 (esperanza) · sound → (d) done: melody music bed (plucked piano arpeggios Am–F–G–E → C major at the turning word, 4-note motif) + water SFX (2026-12-08-esperanza/code/audio.py).
+- Next candidates: (a) captions word-by-word with real timings (silence detection per word); (e) titles/cover A/B: two cover texts, user picks for the hand-upload.
