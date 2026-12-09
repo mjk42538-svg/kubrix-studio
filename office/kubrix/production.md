@@ -11,3 +11,7 @@
 8. Upload: YouTube via the Windsor.ai connector (account "123744"; upload_video needs a PUBLIC direct link ≤100 MB, e.g. Dropbox dl=1), or the user uploads manually. TikTok: manual upload (Windsor only handles TikTok comments).
    Publish ONLY after the user approves the episode.
 9. Credits: no paid tools used (Flashloop has no subscription; don't use it).
+
+## 9 Dec 2026 — render in the foreground
+Background `nohup` render loops get frozen (and the workspace can roll back to a checkpoint) while the session waits. Render in foreground chunks instead: a script that starts two `RESUME=1 BUDGET=530 node render.mjs frames <half>` workers with `&` and `wait`s, called repeatedly with a 600 s tool timeout (~375 frames per call at 1080x1920).
+Mirrors: `mirror(w, h, pos, rotY, color, parent)` in shorts/mirror1/web/story.js (three Reflector; layer 1 = only in mirrors, layer 2 = only in the room; `mcam()` aims a camera at a head's reflection). Keep the camera on the side AWAY from a raised arm.
