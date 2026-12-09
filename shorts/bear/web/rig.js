@@ -87,7 +87,8 @@ export function drawFace(c, f, opt = {}) {
     c.restore();
     c.strokeStyle = INK; c.lineWidth = 8; c.beginPath(); c.moveTo(cx - w, my + corner + sk); c.quadraticCurveTo(cx, top - (f.mouthO * mo * 24), cx + w, my + corner - sk); c.quadraticCurveTo(cx + w * 0.9, bot, cx, bot); c.quadraticCurveTo(cx - w * 0.9, bot, cx - w, my + corner + sk); c.closePath(); c.stroke();
   }
-  if (opt.mustache) { c.fillStyle = opt.mustache; c.beginPath(); c.ellipse(cx - 40, my - 34, 48, 19, -0.25, 0, PI * 2); c.ellipse(cx + 40, my - 34, 48, 19, 0.25, 0, PI * 2); c.fill(); }
+  if (opt.mustache) { c.fillStyle = opt.mustache; c.beginPath(); if (opt.halfMus !== 'L') c.ellipse(cx - 40, my - 34, 48, 19, -0.25, 0, PI * 2); if (opt.halfMus !== 'R') { c.moveTo(cx + 88, my - 34); c.ellipse(cx + 40, my - 34, 48, 19, 0.25, 0, PI * 2); } c.fill(); }
+  if (opt.heart) { const hx = cx + (opt.heart === 'R' ? -1 : 1) * 150, hy = ey + 96, r = 24; c.fillStyle = '#ff2d55'; c.strokeStyle = '#ffffff'; c.lineWidth = 6; c.beginPath(); c.moveTo(hx, hy + r * 1.1); c.bezierCurveTo(hx - r * 2.0, hy - r * 0.2, hx - r * 0.9, hy - r * 1.6, hx, hy - r * 0.5); c.bezierCurveTo(hx + r * 0.9, hy - r * 1.6, hx + r * 2.0, hy - r * 0.2, hx, hy + r * 1.1); c.closePath(); c.fill(); c.stroke(); }
   if (f.sweat > 0.01) { const a = f.sweat; c.fillStyle = `rgba(120,200,255,${0.95 * a})`; c.beginPath(); const sx = cx + 190, sy = 120; c.moveTo(sx, sy - 34); c.quadraticCurveTo(sx + 24, sy + 6, sx, sy + 22); c.quadraticCurveTo(sx - 24, sy + 6, sx, sy - 34); c.fill(); c.fillStyle = `rgba(255,255,255,${0.8 * a})`; ell(c, sx - 6, sy + 4, 5, 8, `rgba(255,255,255,${0.8 * a})`); }
   if (f.tear > 0.01) { ell(c, cx + sep + 18, ey + 64 + f.tear * 40, 10, 15, `rgba(120,200,255,${f.tear})`); }
 }
@@ -160,7 +161,7 @@ export class Rig {
     set(this.LL.hp, p.hipL); set(this.LL.kn, p.knL); set(this.LL.an, p.anL); set(this.LR.hp, p.hipR); set(this.LR.kn, p.knR); set(this.LR.an, p.anR);
     if (this.acc?.update) this.acc.update(p);
     const f = p.faceP || faceParams(p.face || 'neutral', p.face || 'neutral', 0);
-    const key = JSON.stringify(f, (k, v) => typeof v === 'number' ? Math.round(v * 100) / 100 : v) + (p.blink || 0) + (this.faceOpt.eyeCol || '');
+    const key = JSON.stringify(f, (k, v) => typeof v === 'number' ? Math.round(v * 100) / 100 : v) + (p.blink || 0) + (this.faceOpt.eyeCol || '') + (this.faceOpt.heart || '') + (this.faceOpt.halfMus || '');
     if (key !== this.fkey) { this.fkey = key; drawFace(this.fctx, f, { ...this.faceOpt, blink: p.blink || 0 }); this.ftex.needsUpdate = true; }
     if (this.ice) this.ice.update(p.ice || 0, p.t || 0);
     this.root.updateMatrixWorld(true);

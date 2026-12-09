@@ -6,3 +6,6 @@
 - File (commit-pinned): https://raw.githubusercontent.com/mjk42538-svg/kubrix-studio/46607fddaa6bd0aa55e6dc28ee0b164d64d0fb87/kubrix_echo.mp4 (31.9 MB). Upload text: upload.md. Cover: cover.jpg.
 - Comments ✅ none new · Stats ✅ logged, lesson 19.
 - Next run: if the user didn't upload it by hand, upload THIS file first thing (before other channels use the daily slot); the Hush remake (2026-12-07 status.md) is also still unpublished.
+
+## 9 Dec update
+- Upload ✅ (9 Dec run, first action) Windsor upload_video → https://www.youtube.com/watch?v=wERPo-s-zA4 (private, scheduled 2026-12-09 21:00 Madrid), same file + upload.md text.

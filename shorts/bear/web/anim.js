@@ -96,7 +96,7 @@ export function act(rig, t, spec) {
     const [sx, sy] = saccade(ft, rig.seed); f.lookX += (spec.look?.[0] || 0) + sx * (spec.noSacc ? 0 : 0.6); f.lookY += (spec.look?.[1] || 0) + sy * (spec.noSacc ? 0 : 0.6);
     if (spec.talk) for (const [a, b, amp = 1] of spec.talk) if (ft >= a && ft <= b) { const v = clamp(env(ft) * 1.25) * amp; f.mouthOpen = Math.max(f.mouthOpen, v * 0.85); f.mouthO = lerp(f.mouthO, 0.35 + 0.35 * Math.sin(ft * 23 + rig.seed), v); f.teeth = v > 0.3 ? Math.max(f.teeth, 0.6) : f.teeth; }
   }
-  p.faceP = f; p.blink = (spec.freeze != null && t > spec.freeze) || spec.noBlink ? 0 : blinkAt(ft, rig.seed);
+  p.faceP = f; p.blink = (spec.freeze != null && t > spec.freeze) || spec.noBlink ? 0 : blinkAt(ft, rig.seed); if (spec.eyesClosed) p.blink = 1;
   p.t = ft; p.ice = spec.ice ? spec.ice(t) : 0;
   rig.apply(p);
   for (const side of ['L', 'R']) { const ik = p['ik' + side]; if (ik && ik.k > 0.001) { const tw = new THREE.Vector3(...ik.t).applyMatrix4(rig.root.matrixWorld); rig.reach(side, [tw.x, tw.y, tw.z], ik.k, ik.pole || [1, -0.5, -0.2]); } }
