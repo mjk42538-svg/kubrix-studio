@@ -1,4 +1,4 @@
-**6 Dec 2026 (user order): new style office/style_refs/stickman_night.md + alternate GRAPHIC/REFLECTION. The ladder still applies inside it; next aspect: #7 tournament format test (#5 dialogue + #6 sound punch DONE 8 Dec).**
+**6 Dec 2026 (user order): new style office/style_refs/stickman_night.md + alternate GRAPHIC/REFLECTION. The ladder still applies inside it; #7 tournament DONE 9 Dec (ring REFLECTION). Next: add #8 below.**
 
 # Improvement plan: make each video better than the last (user request, 29 Nov 2026)
 
@@ -37,4 +37,5 @@ a question hook, and a question/cliffhanger ending.
 | 4 | Story arc | Question hook → rivals mock → low point (rain, doubt labels) → turning line → letter-by-letter name reveal → cliffhanger question ending that sets up a series. | DONE 7 Dec (climb Short DoQLD9eGmO4: storm low point, typed turning line, DISCIPL___ reveal, red-eyed figure cliffhanger; code in episodes/2026-12-08-goup/code) |
 | 5 | Character dialogue | Short dialogue boxes with a speaker tag ("EXCUSES: Tomorrow."), fewer full-sentence captions; voiceover stays as narrator. | DONE 8 Dec (Jan-1 REFLECTION -eU2FDWwKWI: dialogue boxes w/ speaker pills + own Kokoro voices; code episodes/2026-12-08-jan1/code) |
 | 6 | Sound punch | Music-driven mix with hits on every counter jump and reveal; louder, punchier SFX (keep the voice clear). | DONE 8 Dec (ice GRAPHIC: crack/splash/tap/shutter/wind synth SFX; code episodes/2026-12-09-ice/code/audio.py) |
-| 7 | Format test: tournament | "WHO SURVIVES?" elimination of personified habits/emotions, with viewers guessing the winner. | TODO |
+| 7 | Format test: tournament | "WHO SURVIVES?" elimination of personified habits/emotions, with viewers guessing the winner. | DONE 9 Dec (ring REFLECTION: fighter cards + records, GUESS-THE-WINNER bracket, K.O.s, ??? → YOU reveal; code episodes/2026-12-09-ring/code) |
+| 8 | Series payoff | Part 2 of the climb cliffhanger ("WHO IS IT?" — viewers guessed OBSESSION): answer the guesses, name the commenters' guess on screen, end on a new question. | TODO |

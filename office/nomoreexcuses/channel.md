@@ -8,4 +8,5 @@
 - Growth rules (user order, 30 Nov 2026): follow office/growth_rules.md (Vruuk "Shorts stuck at 1K" tips) in every video: rotate the idea, scroll-stopping first 3 s, comment trigger + subtle subscribe line, list trending sounds for the manual upload
 - **House style from the next video (user order, 1 Dec 2026): "kinetic red" — follow office/style_refs/kinetic_red.md** (red/black/cream kinetic typography, one icon per line, ~1 s cuts, angry second-person coach, swearing censored like the reference). This replaces the white-stickman-on-black look; stickmen become small props.
 - **House style from 6 Dec 2026 (user order): "stickman night" — follow office/style_refs/stickman_night.md** (replaces kinetic red on this channel). Alternate GRAPHIC (no narration) and REFLECTION (voiceover) every video; suggest 1 TikTok + 1 YouTube Shorts sound each time.
+- ElevenLabs back on 9 Dec 2026 (creator tier ~107K credits) → 1 Short per run again.
 - Free voice (when ElevenLabs < 1,500 credits): Kokoro am_fenrir, en-us (office/voice_fallback.md).

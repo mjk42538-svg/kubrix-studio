@@ -1,0 +1,7 @@
+- NOT UPLOADED YET: Windsor "daily YouTube upload limit for this team: 1 upload a day" (Kubrix used today's slot). Upload after the ice Short.
+- Hosted file (ready): https://raw.githubusercontent.com/mjk42538-svg/kubrix-studio/a7f99c3221bb71bb405428d6a4aa2f6d7569808a/nme_ring_20261209.mp4
+- Title: 5 Fighters Want Your Morning. Only 1 Wins 🥊
+- Description: Snooze. Your phone. Excuses. Comfort. Every morning at 6 they fight for you, and the smallest fighter has only one move. / Who won YOUR ring this morning? 👇 / #shorts #motivation #discipline #morningroutine #selfimprovement
+- Tags: morning motivation, discipline, snooze button, 5 second rule, morning routine, motivational shorts, stickman animation, self improvement, wake up early, who wins
+- Pinned comment: "Be honest: who won your ring this morning? 🥊 Snooze, Phone, Excuses, Comfort… or YOU?"
+- Sounds: TikTok — "Careful Consideration" (Jon Björk) under the voice at low volume; YouTube Shorts — a dark piano/trap "boxing walkout" style trending sound at low volume.

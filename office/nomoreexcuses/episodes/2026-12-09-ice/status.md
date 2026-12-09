@@ -1,1 +1,1 @@
-PENDING UPLOAD (Windsor 1 upload/day cap hit on 8 Dec). Next run: upload this first (publish 9 Dec 21:00 Madrid if 13:00 is too close), then the new Short.
+PENDING UPLOAD — 9 Dec retry refused too (Windsor 1/day team cap, Kubrix used the slot). Upload at the start of the next run with a free slot, publish 21:00 Madrid that day.
