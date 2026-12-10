@@ -1,0 +1,104 @@
+PAGE warning [.WebGL-0x329400345600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+PAGE warning [.WebGL-0x329400345600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x329400345600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x329400345600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+frame 1490 (25/1465) 2.64 s/f
+frame 1515 (50/1465) 2.94 s/f
+frame 1540 (75/1465) 3.02 s/f
+frame 1565 (100/1465) 2.99 s/f
+frame 1590 (125/1465) 3.13 s/f
+frame 1615 (150/1465) 3.16 s/f
+frame 1640 (175/1465) 3.03 s/f
+BUDGET STOP at 1646
+done 180 frames 3.00 s/f
+PAGE warning [.WebGL-0x23c400353e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+PAGE warning [.WebGL-0x23c400353e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x23c400353e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x23c400353e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+frame 1670 (25/1285) 2.09 s/f
+frame 1695 (50/1285) 2.42 s/f
+frame 1720 (75/1285) 2.66 s/f
+frame 1745 (100/1285) 2.78 s/f
+frame 1770 (125/1285) 2.81 s/f
+frame 1795 (150/1285) 2.94 s/f
+frame 1820 (175/1285) 3.05 s/f
+BUDGET STOP at 1823
+done 177 frames 3.05 s/f
+PAGE warning [.WebGL-0x228c00355600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+PAGE warning [.WebGL-0x228c00355600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x228c00355600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x228c00355600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+frame 1847 (25/1108) 3.74 s/f
+frame 1872 (50/1108) 3.77 s/f
+frame 1897 (75/1108) 3.90 s/f
+frame 1922 (100/1108) 3.95 s/f
+frame 1947 (125/1108) 3.88 s/f
+BUDGET STOP at 1965
+done 142 frames 3.82 s/f
+PAGE warning [.WebGL-0x1dec00367e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+PAGE warning [.WebGL-0x1dec00367e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x1dec00367e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x1dec00367e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+frame 1989 (25/966) 3.38 s/f
+frame 2014 (50/966) 3.58 s/f
+frame 2039 (75/966) 3.62 s/f
+frame 2064 (100/966) 3.71 s/f
+frame 2089 (125/966) 3.68 s/f
+frame 2114 (150/966) 3.45 s/f
+BUDGET STOP at 2126
+done 161 frames 3.36 s/f
+PAGE warning [.WebGL-0x1a8c00388a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+PAGE warning [.WebGL-0x1a8c00388a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x1a8c00388a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x1a8c00388a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+frame 2150 (25/805) 2.40 s/f
+frame 2175 (50/805) 2.53 s/f
+frame 2200 (75/805) 2.64 s/f
+frame 2225 (100/805) 2.73 s/f
+frame 2250 (125/805) 2.91 s/f
+frame 2275 (150/805) 3.25 s/f
+BUDGET STOP at 2293
+done 167 frames 3.25 s/f
+PAGE warning [.WebGL-0x352400390a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+PAGE warning [.WebGL-0x352400390a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x352400390a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x352400390a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+frame 2317 (25/638) 2.71 s/f
+frame 2342 (50/638) 2.78 s/f
+frame 2367 (75/638) 2.87 s/f
+frame 2392 (100/638) 2.93 s/f
+frame 2417 (125/638) 3.21 s/f
+frame 2442 (150/638) 3.39 s/f
+BUDGET STOP at 2451
+done 158 frames 3.44 s/f
+PAGE warning [.WebGL-0x23cc00376200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+PAGE warning [.WebGL-0x23cc00376200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x23cc00376200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x23cc00376200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+frame 2475 (25/480) 3.93 s/f
+frame 2500 (50/480) 3.82 s/f
+frame 2525 (75/480) 3.70 s/f
+frame 2550 (100/480) 3.71 s/f
+frame 2575 (125/480) 3.59 s/f
+frame 2600 (150/480) 3.40 s/f
+BUDGET STOP at 2613
+done 162 frames 3.34 s/f
+PAGE warning [.WebGL-0x125c00377e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+done 0 frames 0.00 s/f
+PAGE warning [.WebGL-0x125c00377e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE warning [.WebGL-0x110400ad0c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+PAGE warning [.WebGL-0x110400ad0c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+done 0 frames 0.00 s/f
+PAGE warning [.WebGL-0x2a540036ca00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+PAGE error Failed to load resource: the server responded with a status of 404 (Not Found)
+done 0 frames 0.00 s/f
+PAGE warning [.WebGL-0x2a540036ca00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels

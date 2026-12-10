@@ -1,4 +1,8 @@
 # Stats log (newest first)
+- 2026-12-10 10:50 UTC · channel snapshot: 13,919 total views · 37 subscribers (+0 vs 9 Dec) · 13 public videos (The Echo went public 9 Dec 21:00; Hush 53 s q2qLIwmUdow public since 8 Dec)
+  - Lifetime (Data API): The Echo 1,135 views / 14 likes in ~15 h · Hush P1 (53 s) 1,314 / 12 · Swipe 1,286 / 15 · Snow Clones P1 1,242 / 27 · HUSS 1,518 · Don't Swipe 1,463 · One Wish 1,401 · P1 1,359 · Danced 1,338 · P2 1,239 · P5 873 · P3 793 · P4 312
+  - Last 7 days (Analytics; Echo/Hush not in rows yet): Swipe 1,292 views, 77.8% APV (54.5 s), +2 subs
+  - Comments: none new
 - 2026-12-09 10:45 UTC · channel snapshot: 37 subscribers (+4 vs 8 Dec) · 11 public videos — still NO new Kubrix video since Swipe (6 Dec): the Hush remake and The Echo never reached the channel; The Echo uploaded this run for 9 Dec 21:00 (wERPo-s-zA4)
   - Lifetime (Data API): Swipe 1,262 · Snow Clones P1 1,239 · HUSS 1,517 · Don't Swipe 1,462 · One Wish 1,395 · P1 1,357 · Danced 1,334 · P2 1,238 · P5 869 · P3 789 · P4 310
   - Last 7 days (Analytics): Swipe 1,262 views, 79.1% APV (55.4 s), 15 likes, +2 subs (best APV ever on the channel) · P5 213, 37.2% · Snow Clones P1 119, 48.6%

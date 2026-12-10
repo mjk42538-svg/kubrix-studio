@@ -22,6 +22,7 @@ everybody plays Conquer the Multiverse by OMGB044. Except me. And you promote it
 - Kid-safe as always; never ask viewers for personal info.
 
 ## Upload order
+- 10 Dec: BUILT (episodes/2026-12-10-conquer-the-multiverse) but the Windsor daily slot was gone; upload it first next run unless the user uploaded it by hand.
 The user asked for this to be the NEXT video, so the promo episode takes the next Windsor upload slot. The finished
 Mirror Thing episode (2026-12-09-mirror-thing/status.md) and the Hush remake stay in reserve for the following days.
 If the promo build fails, upload the Mirror Thing that day instead (never skip a day).
