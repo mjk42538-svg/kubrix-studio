@@ -1,3 +1,4 @@
+- UPLOADED 10 Dec 2026: wqpHXga_6J4 (https://www.youtube.com/watch?v=wqpHXga_6J4), private, publish_at 2026-12-10T21:00:00+01:00.
 - NOT UPLOADED YET: Windsor refused ("daily YouTube upload limit for this team: 1 upload a day", resets midnight Pacific = 09:00 Madrid).
 - Hosted file (ready): https://raw.githubusercontent.com/mjk42538-svg/kubrix-studio/de021449ece4c720d93ef38d16ddeb352860105f/nme_ice_20261209.mp4
 - Title: 5 Tried to Cross the Ice. Only 1 Made It 🧊

@@ -1,4 +1,4 @@
-**6 Dec 2026 (user order): new style office/style_refs/stickman_night.md + alternate GRAPHIC/REFLECTION. The ladder still applies inside it; #7 tournament DONE 9 Dec (ring REFLECTION). Next: add #8 below.**
+**6 Dec 2026 (user order): new style office/style_refs/stickman_night.md + alternate GRAPHIC/REFLECTION. The ladder still applies inside it; #8 series payoff DONE 10 Dec (obsession Part 2). Next: #9 below.**
 
 # Improvement plan: make each video better than the last (user request, 29 Nov 2026)
 
@@ -38,4 +38,5 @@ a question hook, and a question/cliffhanger ending.
 | 5 | Character dialogue | Short dialogue boxes with a speaker tag ("EXCUSES: Tomorrow."), fewer full-sentence captions; voiceover stays as narrator. | DONE 8 Dec (Jan-1 REFLECTION -eU2FDWwKWI: dialogue boxes w/ speaker pills + own Kokoro voices; code episodes/2026-12-08-jan1/code) |
 | 6 | Sound punch | Music-driven mix with hits on every counter jump and reveal; louder, punchier SFX (keep the voice clear). | DONE 8 Dec (ice GRAPHIC: crack/splash/tap/shutter/wind synth SFX; code episodes/2026-12-09-ice/code/audio.py) |
 | 7 | Format test: tournament | "WHO SURVIVES?" elimination of personified habits/emotions, with viewers guessing the winner. | DONE 9 Dec (ring REFLECTION: fighter cards + records, GUESS-THE-WINNER bracket, K.O.s, ??? → YOU reveal; code episodes/2026-12-09-ring/code) |
-| 8 | Series payoff | Part 2 of the climb cliffhanger ("WHO IS IT?" — viewers guessed OBSESSION): answer the guesses, name the commenters' guess on screen, end on a new question. | TODO |
+| 8 | Series payoff | Part 2 of the climb cliffhanger ("WHO IS IT?" — viewers guessed OBSESSION): answer the guesses, name the commenters' guess on screen, end on a new question. | DONE 10 Dec (obsession Part 2: guess comments on screen, PIP recap of Part 1, YOU WERE RIGHT reveal, burnout twist, poll + Part 3 cliffhanger; code episodes/2026-12-10-obsession/code) |
+| 9 | Thumbnail + first-second test | Set cover.jpg as the real thumbnail via Windsor update_video_thumbnail and A/B the frame-0 wording (question vs. number); judge by views in the first 48 h. | TODO |

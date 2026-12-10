@@ -1,1 +1,1 @@
-PENDING UPLOAD (Windsor 1 upload/day team cap; Kubrix used the 9 Dec slot). Upload after the ice Short; give it the next free 21:00 Madrid slot.
+PENDING UPLOAD (Windsor 1 upload/day team cap). 10 Dec retry refused (ice took the slot). Queue order: obsession (Part 2) next, then this one.

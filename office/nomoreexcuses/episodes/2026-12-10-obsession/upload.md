@@ -1,0 +1,7 @@
+- NOT UPLOADED YET: Windsor "daily YouTube upload limit for this team: 1 upload a day" — today's slot went to the pending ice Short (wqpHXga_6J4, 10 Dec 21:00).
+- Hosted file (ready): https://raw.githubusercontent.com/mjk42538-svg/kubrix-studio/f8e9140f79fbc104938750ac5f874a51123c873a/nme_obsession_20261210.mp4
+- Title: Obsession Got There First. Then This Happened 👀
+- Description: Part 2. Four of you guessed who was waiting on top of the mountain. You were right… but Obsession climbed it in 30 days, and nobody tells you what happens on day 60. / Obsession or Discipline: who's climbing YOUR mountain? 👇 / #shorts #discipline #obsession #motivation #stickman
+- Tags: obsession vs discipline, discipline, motivation, stickman animation, burnout, part 2, who is it, self improvement, motivational shorts, consistency
+- Pinned comment: "You guessed it: it was OBSESSION 🔥 Now be honest — which one is climbing your mountain right now? And who do you think the new climber is? 👀"
+- Sounds (manual upload): TikTok — "A Confident Push" (The Sura Quintet) or "Careful Consideration" (Jon Björk) at low volume under the voice; YouTube Shorts — a dark piano/trap "mountain climb" trending sound at low volume. (Same list as the last runs; no fresh trending-sound data found today.)
